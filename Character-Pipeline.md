@@ -10,7 +10,7 @@ This pipeline exists to provide a fully working method for bringing **custom, hi
 - Motion matching compatibility
 - Full material + texture integration
 
-No third-party paid tools are strictly required, but for best results, some plugins may be used and recommended.
+This lesson uses some paid tools to ensure best results and quality.
 
 ---
 
@@ -21,10 +21,11 @@ No third-party paid tools are strictly required, but for best results, some plug
 - [Blender 4.2+](https://www.blender.org/)
 - [Unreal Engine 5.3+](https://www.unrealengine.com/)
 
-**Plugins & Add-ons:**
-- [Diffeomorphic: Daz to Blender Bridge](https://diffeomorphic.blogspot.com/) (free)
-- [Magic Bones UE5 Rig Creator (optional)](https://www.artstation.com/marketplace/p/Oy5m9/magic-bone-ue5-rig-creator) (paid but recommended)
-- [Cascadeur (optional for animation)](https://cascadeur.com/) (free + pro tiers)
+**Plugins & Add-ons Used in This Lesson:**
+- ✅ [Diffeomorphic: Daz to Blender Bridge](https://diffeomorphic.blogspot.com/) *(free)*
+- ✅ [Magic Bones UE5 Rig Creator](https://www.artstation.com/marketplace/p/Oy5m9/magic-bone-ue5-rig-creator) *(paid – rigging for UE5)*
+- ✅ [Hair Tool for Blender](https://bartoszstyperek.gumroad.com/l/hairtool) *(paid – for hair creation and conversion)*
+- ✅ [Cascadeur (optional for animation)](https://cascadeur.com/) *(free + pro tiers)*
 
 ---
 
@@ -38,8 +39,9 @@ No third-party paid tools are strictly required, but for best results, some plug
 2. **Blender**
    - Merge geografts and clean mesh
    - Subdivide and apply morphs
-   - Create or transfer rig (Auto-Rig Pro, Magic Bones)
+   - Create or transfer rig (Magic Bones used here)
    - Generate shapekeys (morph targets)
+   - Create or convert hair with Hair Tool
    - Finalize and export FBX to Unreal
 
 3. **Unreal Engine 5**
@@ -51,5 +53,5 @@ No third-party paid tools are strictly required, but for best results, some plug
 
 ---
 
-> ✅ This documentation is designed for **precision, repeatability, and visual quality** — even if you don’t own Maya or other pro tools. We do everything with what’s accessible and open, with paid tools as optional enhancers.
+> ✅ This documentation is designed for **precision, repeatability, and visual quality** — using a Blender-focused workflow. You do not need Maya or ZBrush to follow this course.
 
