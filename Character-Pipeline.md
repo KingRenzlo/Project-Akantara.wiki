@@ -1,5 +1,7 @@
 # Character Creation Pipeline – Overview
-
+<p align="center">
+  <img src="https://imgur.com/LQLS9X4.png" width="800">
+</p>
 ## 🎯 Mission Statement
 
 This pipeline exists to provide a fully working method for bringing **custom, high-fidelity Genesis 8.1 characters** from **Daz Studio** into **Unreal Engine 5**, with support for:
