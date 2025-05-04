@@ -1,8 +1,13 @@
-# Character Base Creation Pipeline (Daz Studio to Unreal Engine)
+# Character Creation Pipeline – Daz Studio
+
+## Overview
+This section covers the setup and export process for creating a base character mesh using Daz Studio, to prepare it for morphs, Blender processing, and eventual Unreal Engine integration.
+
+---
 
 ## Step 1: Set Up File Structure
 
-1. Open the Content Library in Daz Studio.
+1. Open the **Content Library** in Daz Studio.
 2. Right-click on **Daz Studio Formats** → *Add Base Directory*.
 3. Create a base directory for your personal content (e.g., `MyProjects`).
 4. Inside that base directory:
@@ -10,29 +15,39 @@
    - Create another subfolder called `Working`.
 
 5. **Make the `Masters` folder read-only:**
-   - Right-click `Masters` in the file browser → *Browse to Folder Location*.
-   - Go up one directory, right-click `Masters` → *Properties* → check **Read Only**.
+   - Right-click `Masters` in the Content Library → *Browse to Folder Location*.
+   - In the file browser, go up one directory.
+   - Right-click the `Masters` folder → *Properties* → enable **Read Only**.
+
+---
 
 ## Step 2: Shape Your Base Character
 
-- Load **Genesis 8.1 Female** (or your chosen base).
-- Apply any shaping morphs as desired.
-- [Tips on creating a good character base](#) *(insert real link later)*
+- Load **Genesis 8.1 Female** (or your preferred Genesis base).
+- Apply any shaping morphs as desired to create your character’s body and face.
+- **Note:** Avoid extreme stylization, as it may break morph compatibility later.
+- 👉 [Tips on creating a good character base](#) *(insert working link later)*
+
+---
 
 ## Step 3: Finalize and Save the Master Scene
 
-1. Delete the **eyelashes** and **tear line** from the scene.
-2. If using **genitals**, load and fit them now.
-3. Select the base figure → `Edit → Figure → Rigging → Adjust Rigging to Shape`.
-4. Apply any **materials** or **textures** to your figure.
-   - Keep in mind: **only the diffuse and normal textures** carry into Unreal — not the material setup.
+1. **Delete** the **eyelashes** and **tear line** from the scene.
+2. If needed, **add and fit genitals**.
+3. With the figure selected:  
+   → Go to `Edit → Figure → Rigging → Adjust Rigging to Shape`.
+4. Apply any desired **materials or textures**.
+   - Only the **diffuse** and **normal maps** will carry over to Unreal — not full material setups.
 
-5. Save this finalized base figure to the `Masters` folder:
+5. **Save the finalized base**:
    - In the Content Library, select `Masters`.
    - Click the **+ icon** at the bottom → *Scene*.
-   - Name your scene appropriately and save.
+   - Name and save your scene appropriately.
 
-## Step 4: Save Working Version
+---
 
-- Save a copy of your current scene in the `Working` folder.
-- You’ll use this one for Diffeomorphic export and modifications.
+## Step 4: Save a Working Copy
+
+- Save a duplicate of your current scene in the `Working` folder.
+- This version will be used for export and modification via **Diffeomorphic**.
+
