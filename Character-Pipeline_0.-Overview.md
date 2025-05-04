@@ -23,7 +23,7 @@ This lesson uses some paid tools to ensure best results and quality.
 - [Unreal Engine 5.3+](https://www.unrealengine.com/)
 
 **Plugins & Add-ons Used in This Lesson:**
-- ✅ [Diffeomorphic: Daz to Blender Bridge](https://diffeomorphic.blogspot.com/) *(free)*
+- ✅ [Diffeomorphic 1.6.2 : Daz to Blender Bridge](https://diffeomorphic.blogspot.com/2022/11/version-162-of-daz-importer-and-mhx.html) *(free)*
 - ✅ [Magic Bones UE5 Rig Creator](https://www.artstation.com/marketplace/p/Oy5m9/magic-bone-ue5-rig-creator) *(paid – rigging for UE5)*
 - ✅ [Hair Tool for Blender](https://bartoszstyperek.gumroad.com/l/hairtool) *(paid – for hair creation and conversion)*
 - ✅ [Cascadeur (optional for animation)](https://cascadeur.com/) *(free + pro tiers)*
