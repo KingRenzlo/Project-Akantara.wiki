@@ -37,7 +37,7 @@ An epic mythos of divine war, lost civilizations, and the survival of ancient kn
 - 📖 [Glossary of Akantara](Glossary-of-Akantara)  
   _Terms, races, and ancient words._
 
-- ⚙️ [Development Notes](Development-Notes)  
+- ⚙️ [Development](Development)  
   _WIP features, engine notes, or debug logs._
 
 ---
