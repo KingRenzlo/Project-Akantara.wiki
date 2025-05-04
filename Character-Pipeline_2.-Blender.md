@@ -28,9 +28,3 @@ This version pairing ensures:
 
 ---
 
-## Step 1: Export from Daz Studio using Diffeomorphic
-
-You will need **Diffeomorphic v1.6.2** installed inside your Daz library.
-
-1. Open your **Working** version of the character scene in **Daz Studio**.
-2. In the **Content Library**, go to:
