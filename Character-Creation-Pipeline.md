@@ -71,7 +71,7 @@ Once installed:
 3. In the **Scene** tab:
    - Ensure your **character mesh is selected**.
    - Expand the character tree to ensure you are targeting the **Genesis 8.1** base figure.
-   - Ensure **Hip**, any **geografts** (e.g., *Golden Palace v2*), and **shells** are **not selected**.
+   - Ensure **Hip**, any **geografts** (e.g., *Golden Palace v2*), and **shells** are **not selected** and that no other meshes are present.
    
 4. Run the **Export HD to Blender** script by double-clicking it. 
 
