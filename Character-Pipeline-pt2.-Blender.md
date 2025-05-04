@@ -64,3 +64,43 @@ We will create and save at least **two key Blender files**:
 ---
 
 > Proceed slowly, double-check every setting, and always keep backup saves of your `.blend` files at each stage.
+
+---
+
+## Step 2: Begin in Blender
+
+1. Open a **new blank project** in **Blender 2.93 LTS**.
+2. In the default scene, **delete the default cube** (select it and press `X`, then confirm).
+
+3. On the **right side of the 3D viewport**, open the sidebar (`N` key if it's hidden).
+
+4. Look for the tab labeled **"Daz Importer"** – this appears only if **Diffeomorphic is installed correctly**.
+
+5. Click on the **Daz Importer** tab to open its tools panel.
+
+6. At the top of this panel, click **"Import Daz"** to bring up the file browser.
+
+> This will allow you to select and import your `.duf` file previously exported from Daz Studio.
+
+---
+
+## Step 3: Locate and Import Your `.duf` File
+
+The **Daz Importer** panel uses a simplified file browser that lacks many of the configuration checkboxes shown in the Easy Import panel.  
+That’s intentional—we want **maximum manual control**, and we’ll address each element individually as needed.
+
+1. In the **Blender file view**, navigate to the location of your **Diffeomorphic-exported `.duf` file**.
+
+   - If you recently copied the file path from Daz Studio, you can **paste it directly** into Blender’s file path field.
+   - If you don’t remember the location:
+     - Go back into **Daz Studio**
+     - Click **File → Save As** (this opens the current working directory)
+     - **Copy the file path**
+     - Close the Save As window
+     - Return to Blender and paste the path into the file browser
+
+2. Locate your character’s `.duf` file.
+
+3. Click the `.duf` file and press **"Import"**.
+
+> Your character will now load into Blender using the base import settings. Next, we’ll fine-tune cleanup, geograft merging, and morph preparation.
