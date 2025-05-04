@@ -31,27 +31,12 @@ This lesson uses some paid tools to ensure best results and quality.
 
 ## 🔁 High-Level Pipeline Stages
 
-1. **Daz Studio**
-   - Shape your base character
-   - Apply genitals (if needed)
-   - Prepare and export using Diffeomorphic
-
-2. **Blender**
-   - Merge geografts and clean mesh
-   - Subdivide and apply morphs
-   - Create or transfer rig (Magic Bones used here)
-   - Generate shapekeys (morph targets)
-   - Create or convert hair with Hair Tool
-   - Finalize and export FBX to Unreal
-
-3. **Unreal Engine 5**
-   - Import skeletal mesh + morphs
-   - Set up material system
-   - Apply motion matching rig (IK Retargeter)
-   - Test animation compatibility
-   - Optional: Groom hair, clothing, physics, etc.
+1. [**Daz Studio** → Character Shaping, Genitalia, & Export](#daz-studio)
+2. [**Blender** → Mesh Cleanup, Morphs, Rigging, Hair, FBX Export](#blender)
+3. [**Unreal Engine 5** → Import, Animation, Retargeting, Materials](#unreal-engine-5)
 
 ---
 
-> ✅ This documentation is designed for **precision, repeatability, and visual quality** — using a Blender-focused workflow. You do not need Maya or ZBrush to follow this course.
+## ✅ Ready to Begin?
 
+➡️ [**Start the Pipeline → Daz Studio Setup**](#daz-studio)
