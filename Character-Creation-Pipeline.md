@@ -1,4 +1,4 @@
-# Character Creation Pipeline – Daz Studio
+# Daz Studio
 
 ## Overview
 This section covers the setup and export process for creating a base character mesh using Daz Studio, to prepare it for morphs, Blender processing, and eventual Unreal Engine integration.
