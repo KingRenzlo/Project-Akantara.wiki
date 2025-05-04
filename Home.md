@@ -45,4 +45,3 @@ An epic mythos of divine war, lost civilizations, and the survival of ancient kn
 
 ---
 
-**You are the Lorekeeper. Begin recording.**
