@@ -1,6 +1,9 @@
 ![Barbarian Concept](https://github.com/KingRenzloEGE/Project-Akantara/wiki/BarbarianSister001.png)
 
 # 🛡️ Project Akantara – Intellectual Property Notice
+<p align="center">
+  <img src="https://i.imgur.com/NCXt0Ly.png" width="800">
+</p>
 
 All content within this repository and associated wiki — including but not limited to:
 
