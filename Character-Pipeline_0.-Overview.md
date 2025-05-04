@@ -1,4 +1,3 @@
-# Character Creation Pipeline – Overview
 <p align="center">
   <img src="https://imgur.com/LQLS9X4.png" width="800">
 </p>
