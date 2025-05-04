@@ -28,7 +28,8 @@ This section covers the setup and export process for creating a base character m
 - Load **Genesis 8.1 Female** (or your preferred Genesis base).
 - Apply any shaping morphs as desired to create your character’s body and face.
 - **Note:** Avoid extreme stylization, as it may break morph compatibility later.
-- 👉 [Tips on creating a good character base](#) *((https://github.com/KingRenzlo/Project-Akantara/wiki/Tips-on-creating-a-good-character-base))*
+- 👉 [Tips on creating a good character base](https://github.com/KingRenzlo/Project-Akantara/wiki/Tips-on-creating-a-good-character-base)
+
 
 ---
 
