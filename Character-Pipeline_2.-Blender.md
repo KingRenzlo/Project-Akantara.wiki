@@ -28,3 +28,39 @@ This version pairing ensures:
 
 ---
 
+### Step 1: Understanding the Workflow
+
+Before diving into the Blender workflow, it's critical to understand the structure and logic behind the steps we’re about to take.
+
+We will be saving out **multiple Blender files**, each dedicated to a specific task in the pipeline. This is essential because **certain operations—like morph export or applying modifiers—can break compatibility or prevent reversibility** later on. Our goal is to ensure morphs and geometry remain usable and reproducible throughout the process.
+
+---
+
+### File Strategy:
+
+We will create and save at least **two key Blender files**:
+
+1. **Base Character File**  
+   - Geografts: **Merged**  
+   - Subdivision: **1x applied**
+   - Purpose: Acts as the **foundation for morph imports** and final UE5 rigging
+   - This file is saved and **never altered** beyond cleanup—it’s your **master base**
+
+2. **Morph Exporter File**  
+   - Geografts: **Merged**  
+   - Subdivision: **1x modifier applied (not applied to mesh yet)**  
+   - Purpose: Used to export morphs **one at a time**  
+   - Morphs are exported with **Apply Modifiers enabled**, producing **1x subdivided OBJ morphs** that match the base
+
+---
+
+### Critical Notes:
+
+- This process is **very delicate**.  
+- The **order of operations must be followed exactly** or the pipeline **will break**.
+- Geograft merging, vertex count preservation, and morph compatibility **are all tightly coupled**.
+- Errors here often result in wasted time and broken exports—**be meticulous**.
+
+---
+
+> Proceed slowly, double-check every setting, and always keep backup saves of your `.blend` files at each stage.
