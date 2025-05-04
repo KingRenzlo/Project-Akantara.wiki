@@ -1,6 +1,6 @@
 ---
 
-### ⚠️ Intellectual Property Notice
+### ⚠️ Intellectual Property Notice!
 
 All content within this wiki, including but not limited to narrative lore, character designs, gameplay systems, technical workflows, and original artwork, is part of **Project Akantara**, an original IP by KingRenzloEGE.
 
