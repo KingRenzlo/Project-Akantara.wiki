@@ -19,7 +19,7 @@ This lesson uses some paid tools to ensure best results and quality.
 
 **Core Software:**
 - [Daz Studio 4.22+](https://www.daz3d.com/get_studio)
-- [Blender 4.2+](https://www.blender.org/) & [Blender 2.9](https://www.blender.org/download/releases/2-93/)
+- [Blender 4.2+](https://www.blender.org/) & [Blender 2.9 (Diffeo Import)](https://www.blender.org/download/releases/2-93/)
 - [Unreal Engine 5.3+](https://www.unrealengine.com/)
 
 **Plugins & Add-ons Used in This Lesson:**
