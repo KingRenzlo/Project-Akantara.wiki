@@ -1,4 +1,7 @@
 # 🌌 Project Akantara Wiki
+<p align="center">
+  <img src="https://i.imgur.com/NCXt0Ly.png" width="800">
+</p>
 
 Welcome, traveler, to the living codex of **Project Akantara** —  
 An epic mythos of divine war, lost civilizations, and the survival of ancient knowledge.
