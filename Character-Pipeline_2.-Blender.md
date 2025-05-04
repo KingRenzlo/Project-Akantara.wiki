@@ -1,5 +1,4 @@
-Blender
-## Overview
+## Blender
 
 This section covers the Blender phase of the character pipeline, beginning with the import of your Daz character via Diffeomorphic, continuing through geometry cleanup, morph management, rigging, and preparing the model for UE5 export.
 
