@@ -9,7 +9,7 @@ Use this as a reference for systems building, asset integration, and maintaining
 
 ## 📚 Start Building
 
-### 1. [Character Pipeline](Character-Pipeline)
+### 1. [Character Pipeline](Character-Pipeline_0.-Overview)
 From Daz to UE5 using Blender. Covers morph preservation, rigging strategies (Magic Bones vs Auto-Rig Pro), geografts, and animation prep.
 
 ### 2. [Character Design](Character-Design)
