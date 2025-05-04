@@ -72,7 +72,6 @@ Once installed:
    - Ensure your **character mesh is selected**.
    - Expand the character tree to ensure you are targeting the **Genesis 8.1** base figure.
    - Ensure **Hip**, any **geografts** (e.g., *Golden Palace v2*), and **shells** are **not selected**.
-     > ⚠️ This ensures only the base character mesh is exported for now.
    
 4. Run the **Daz to Blender** script by double-clicking it.
 
