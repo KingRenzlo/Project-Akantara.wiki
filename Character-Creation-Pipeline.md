@@ -79,8 +79,9 @@ Once installed:
 
 Your character will now be exported and ready for import into Blender for processing.
 
-6. You should be prompted with a notification export_highdef_to_blender with confirmation your file was saved to the intended directory in so many seconds. Hot OK to confirm. 
+6. You should be prompted with a notification export_highdef_to_blender with confirmation your file was saved to the intended directory in so many seconds. Hit OK to confirm. 
 
 
 
-➡️ [Continue to Blender Setup →](#blender)
+➡️ [Continue to Blender Setup →](https://github.com/KingRenzlo/Project-Akantara/wiki/Blender-Setup)
+
