@@ -1,0 +1,1 @@
+[Tips on creating a good character base](https://github.com/KingRenzlo/Project-Akantara/wiki/Character-Creation-Pipeline#)
