@@ -8,3 +8,5 @@ All content within this wiki, including but not limited to narrative lore, chara
 > This material is **not open source**, **not free for reuse**, and **may not be replicated, adapted, or redistributed** in any form without **explicit written consent**.
 
 Unauthorized use, including AI model training, derivative works, or commercial exploitation, will be considered a violation of copyright and IP law.
+
+---
