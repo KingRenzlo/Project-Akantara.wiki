@@ -1,3 +1,58 @@
+# Character Creation Pipeline – Blender
+
+## Overview
+
+This section covers the Blender phase of the character pipeline, beginning with the import of your Daz character via Diffeomorphic, continuing through geometry cleanup, morph management, rigging, and preparing the model for UE5 export.
+
+---
+
+## Version Compatibility
+
+To ensure morphs, geografts, and vertex counts behave consistently:
+
+We are using **Blender 2.93** with the matching **Diffeomorphic v1.6** release.
+
+You can download these versions here:
+
+- [Blender 2.93 LTS](https://www.blender.org/download/lts/2-93/)
+- [Diffeomorphic (stable releases)](https://diffeomorphic.blogspot.com/)
+
+This combo ensures:
+
+- Genital geografts are **not auto-merged**
+- Vertex order remains **consistent** with exported OBJ morphs
+- Pipeline **reproducibility across systems**
+
+---
+
+## Step 1: Import with Diffeomorphic
+
+**Before import:**
+
+Open your working `.duf` character scene in Daz Studio.
+
+Make sure you've already:
+
+- Removed eyelashes and tear line  
+- Adjusted rigging to shape  
+- Saved to the **Working** folder  
+
+---
+
+**In Blender (2.93):**
+
+1. Launch Blender and open a new project.
+2. From the top menu:  
+   `File → Import → Daz (.duf)`
+3. Navigate to your `.duf` file from the **Working** folder.
+4. In the import options sidebar:
+   - ✅ **Check**: Merge Rigs  
+   - ❌ **Uncheck**: Merge Geografts (**Important!**)  
+   - ❌ **Uncheck**: Merge Clothing (if any is present)  
+   - ✅ **Check**: Import Morphs *(optional; we’ll cover morphs more later)*  
+5. Click **Import .duf**
+
+After import, your figure and geografts should be fully **separate**, with all geometry **intact and clean**.
 ---
 
 ## Step 5: Export to Blender via Diffeomorphic
