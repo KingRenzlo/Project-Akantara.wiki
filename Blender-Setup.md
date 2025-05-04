@@ -2,8 +2,8 @@
 
 ## Step 5: Export to Blender via Diffeomorphic
 
-You will need **Diffeomorphic** installed in your Daz library for this step.  
-If you haven’t installed it yet, [follow this guide to install Diffeomorphic](https://diffeomorphic.blogspot.com/p/download.html).
+You will need **Diffeomorphic** Version 1.6.2, which is compatible with our pipeline, installed in your Daz library for this step.  
+If you haven’t installed it yet, [follow this guide to install Diffeomorphic](https://diffeomorphic.blogspot.com/2022/11/version-162-of-daz-importer-and-mhx.html).
 
 Once installed:
 
