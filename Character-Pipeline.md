@@ -1,53 +1,55 @@
-# Character Creation Pipeline – Daz Studio
+# Character Creation Pipeline – Overview
 
-## Overview
-This section covers the setup and export process for creating a base character mesh using Daz Studio, to prepare it for morphs, Blender processing, and eventual Unreal Engine integration.
+## 🎯 Mission Statement
 
----
+This pipeline exists to provide a fully working method for bringing **custom, high-fidelity Genesis 8.1 characters** from **Daz Studio** into **Unreal Engine 5**, with support for:
+- Morph targets (shape keys)
+- Genital geografts and body detail
+- Clean topology
+- UE5-ready skeleton rigging
+- Motion matching compatibility
+- Full material + texture integration
 
-## Step 1: Set Up File Structure
-
-1. Open the **Content Library** in Daz Studio.
-2. Right-click on **Daz Studio Formats** → *Add Base Directory*.
-3. Create a base directory for your personal content (e.g., `MyProjects`).
-4. Inside that base directory:
-   - Create a subfolder called `Masters`.
-   - Create another subfolder called `Working`.
-
-5. **Make the `Masters` folder read-only:**
-   - Right-click `Masters` in the Content Library → *Browse to Folder Location*.
-   - In the file browser, go up one directory.
-   - Right-click the `Masters` folder → *Properties* → enable **Read Only**.
+No third-party paid tools are strictly required, but for best results, some plugins may be used and recommended.
 
 ---
 
-## Step 2: Shape Your Base Character
+## 🧰 Required Tools
 
-- Load **Genesis 8.1 Female** (or your preferred Genesis base).
-- Apply any shaping morphs as desired to create your character’s body and face.
-- **Note:** Avoid extreme stylization, as it may break morph compatibility later.
-- 👉 [Tips on creating a good character base](#) *(insert working link later)*
+**Core Software:**
+- [Daz Studio 4.22+](https://www.daz3d.com/get_studio)
+- [Blender 4.2+](https://www.blender.org/)
+- [Unreal Engine 5.3+](https://www.unrealengine.com/)
 
----
-
-## Step 3: Finalize and Save the Master Scene
-
-1. **Delete** the **eyelashes** and **tear line** from the scene.
-2. If needed, **add and fit genitals**.
-3. With the figure selected:  
-   → Go to `Edit → Figure → Rigging → Adjust Rigging to Shape`.
-4. Apply any desired **materials or textures**.
-   - Only the **diffuse** and **normal maps** will carry over to Unreal — not full material setups.
-
-5. **Save the finalized base**:
-   - In the Content Library, select `Masters`.
-   - Click the **+ icon** at the bottom → *Scene*.
-   - Name and save your scene appropriately.
+**Plugins & Add-ons:**
+- [Diffeomorphic: Daz to Blender Bridge](https://diffeomorphic.blogspot.com/) (free)
+- [Magic Bones UE5 Rig Creator (optional)](https://www.artstation.com/marketplace/p/Oy5m9/magic-bone-ue5-rig-creator) (paid but recommended)
+- [Cascadeur (optional for animation)](https://cascadeur.com/) (free + pro tiers)
 
 ---
 
-## Step 4: Save a Working Copy
+## 🔁 High-Level Pipeline Stages
 
-- Save a duplicate of your current scene in the `Working` folder.
-- This version will be used for export and modification via **Diffeomorphic**.
+1. **Daz Studio**
+   - Shape your base character
+   - Apply genitals (if needed)
+   - Prepare and export using Diffeomorphic
+
+2. **Blender**
+   - Merge geografts and clean mesh
+   - Subdivide and apply morphs
+   - Create or transfer rig (Auto-Rig Pro, Magic Bones)
+   - Generate shapekeys (morph targets)
+   - Finalize and export FBX to Unreal
+
+3. **Unreal Engine 5**
+   - Import skeletal mesh + morphs
+   - Set up material system
+   - Apply motion matching rig (IK Retargeter)
+   - Test animation compatibility
+   - Optional: Groom hair, clothing, physics, etc.
+
+---
+
+> ✅ This documentation is designed for **precision, repeatability, and visual quality** — even if you don’t own Maya or other pro tools. We do everything with what’s accessible and open, with paid tools as optional enhancers.
 
