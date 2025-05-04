@@ -66,7 +66,7 @@ Once installed:
 1. Open your **Working** version of the character scene.
 2. In the **Content Library**, navigate to:
    ```
-   Scripts > Diffeomorphic > Daz to Blender
+   Scripts > Diffeomorphic 
    ```
 3. In the **Scene** tab:
    - Ensure your **character mesh is selected**.
