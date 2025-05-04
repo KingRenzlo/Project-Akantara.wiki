@@ -32,7 +32,7 @@ This lesson uses some paid tools to ensure best results and quality.
 
 ## 🔁 High-Level Pipeline Stages
 
-1. [**Daz Studio** → Character Shaping, Genitalia, & Export](#Character-Pipeline_2.-Blender)
+1. [**Daz Studio** → Character Shaping, Genitalia, & Export](Character-Pipeline_2.-Blender)
 2. [**Blender** → Mesh Cleanup, Morphs, Rigging, Hair, FBX Export](#blender)
 3. [**Unreal Engine 5** → Import, Animation, Retargeting, Materials](#unreal-engine-5)
 
