@@ -145,3 +145,44 @@ Once your `.dsf` files are copied:
 
 > This is the **official and clean method** for selectively importing morphs without loading everything from your Daz library.
 > It gives you **precise control** over which morphs are included in your project.
+
+---
+
+## 🔧 Importing Custom Morphs for Geografts
+
+Before we merge the geografts, we need to make sure we have the correct custom morphs **applied to the geograft mesh**.
+
+### Step 1: Select the Geograft Mesh
+
+1. In the **Outliner**, locate and **click the geograft mesh** (e.g., genitals).
+   - You may need to **expand the rig hierarchy** to see it clearly.
+   
+2. Ensure that the **geograft mesh is selected** in the viewport.
+
+---
+
+### Step 2: Import Custom Morphs
+
+1. Go to the **Daz Importer** tab in the sidebar.
+2. Scroll to the **Morphs** section.
+3. Click **Import Custom Morphs**.
+
+---
+
+### Step 3: Locate and Import Your Custom Morph Folder
+
+1. A file dialog will open. **Navigate to the folder** where you stored your custom morphs for the geograft.
+2. **Select the folder**, and then hit **OK**.
+
+> This ensures that only the **custom morphs** for the specific geograft are applied.
+
+---
+
+### Step 4: Confirm Morphs Are Working
+
+- With your custom morphs imported, you can now test them in the **Shape Keys** section of the **Object Data Properties** tab.
+- Ensure that the **morphs work correctly** and are applied to the geograft mesh.
+
+---
+
+> You’re now ready to merge the geograft, and the custom morphs will remain intact for later use.
