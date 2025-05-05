@@ -107,7 +107,7 @@ That’s intentional—we want **maximum manual control**, and we’ll address e
 
 ---
 
-## Step 5: Rig Visibility & Morph Preparation
+## Step 4: Rig Visibility & Morph Preparation
 
 ### Optional Rig Cleanup
 
@@ -122,7 +122,7 @@ Regardless of whether you delete them:
 
 ---
 
-## Step 6: Importing Morphs in Blender
+## Step 5: Importing Morphs in Blender
 
 Now we’ll begin importing morphs into the character mesh using the Diffeomorphic panel.
 
