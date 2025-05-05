@@ -64,7 +64,7 @@ We will create and save at least **two key Blender files**:
 ---
 
 > Proceed slowly, double-check every setting, and always keep backup saves of your `.blend` files at each stage.
----
+
 ---
 
 ## ⚠️ Warning: Brain May Melt
