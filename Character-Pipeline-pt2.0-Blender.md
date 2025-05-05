@@ -127,4 +127,4 @@ Each `.blend` file serves a unique purpose, and they must be preserved in that o
 
 > **You’ve already proven you’re capable. Now finish it.**
 
-➡️ [Let's Do This  →](Character-Pipeline-pt2.0-Blender)
+➡️ [Let's Do This  →](Blender-pt2.1%E2%80%90Morph-Maker-Base)
