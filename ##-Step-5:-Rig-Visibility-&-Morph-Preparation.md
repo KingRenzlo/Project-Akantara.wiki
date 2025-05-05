@@ -51,7 +51,7 @@ Now we’ll begin importing morphs into the character mesh using the Diffeomorph
 
 ---
 
-## ✅ How to Find and Export Specific Morph `.dsf` Files from Daz for Use in Blender (Diffeomorphic)
+### ✅ How to Find and Export Specific Morph `.dsf` Files from Daz for Use in Blender (Diffeomorphic)
 
 If you want to create a **custom folder of morphs** to import using “**Import Custom Morphs**” in Blender, here is the **correct and reliable process**:
 
