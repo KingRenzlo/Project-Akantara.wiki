@@ -84,5 +84,5 @@ Your character will now be exported and ready for import into Blender for proces
 
 
 
-➡️ [Continue to Blender Setup →](Character-Pipeline-pt2.-Blender)
+➡️ [Continue to Blender Setup →](Character-Pipeline-pt2.0-Blender)
 
