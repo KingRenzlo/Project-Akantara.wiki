@@ -136,9 +136,9 @@ Now we’ll begin importing morphs into the character mesh.
 
 ### ✅ Select & Import the Following Morph Groups:
 
-- **Units**  
+- **Facial Animation Morphs**  
   - All will be selected (Expressions, Visemes, FACS Units, FACS Expressions)  
-  - Just click **OK** to import
+  - Just click **OK** to import in each 
 
 - **JCMs** *(Joint Corrective Morphs)*  
   - Check this box and import
