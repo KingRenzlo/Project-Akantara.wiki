@@ -64,12 +64,11 @@ We will create and save at least **two key Blender files**:
 ---
 
 > Proceed slowly, double-check every setting, and always keep backup saves of your `.blend` files at each stage.
+---
+---
 
----
----
 ## 🧬 PHASE I: Creating Our "Morph Maker" Base
----
----
+
 ## Step 2: Begin in Blender
 
 1. Open a **new blank project** in **Blender 2.93 LTS**.
