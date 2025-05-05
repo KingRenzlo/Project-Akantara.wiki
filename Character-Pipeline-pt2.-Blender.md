@@ -149,7 +149,7 @@ Now we’ll begin importing morphs into the character mesh.
 - **Custom Morphs**  
   - These are your **user-defined morphs** — any face, body, or character-specific sliders
 
-> At this time, we will **skip body morphs**, as those will be handled separately for character creation and final sculpting stages.
+> At this time, we will **skip body morphs**, as those will be handled by our Favorites import option.
 
 ---
 
