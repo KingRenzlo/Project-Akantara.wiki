@@ -2,6 +2,7 @@
 <p align="center">
   <img src="https://i.imgur.com/PzsK2jn.png" width="800">
 </p>
+
 ## Overview
 This section covers the setup and export process for creating a base character mesh using Daz Studio, to prepare it for morphs, Blender processing, and eventual Unreal Engine integration.
 
