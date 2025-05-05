@@ -95,9 +95,10 @@ Once your `.dsf` files are copied:
 1. In **Blender**, go to the **Daz Importer tab → Morphs section**.
 2. Click **“Import Custom Morphs”**.
 3. Navigate to the folder you created (e.g., `C:\MyMorphs\`).
-4. Click **OK**.
+4. Select every morph you want to import.
+5. Click **OK**.
 
-✅ Blender will import **only the morphs** in that folder — nothing else.
+✅ Blender will import these morphs.
 
 ---
 
