@@ -67,9 +67,9 @@ We will create and save at least **two key Blender files**:
 ---
 ---
 
-## 🧬 PHASE I: Creating Our "Morph Maker" Base
+# 🧬 PHASE I: Creating Our "Morph Maker" Base
 
-## Step 2: Begin in Blender
+## Step 1: Begin in Blender
 
 1. Open a **new blank project** in **Blender 2.93 LTS**.
 2. In the default scene, **delete the default cube** (select it and press `X`, then confirm).
@@ -86,7 +86,7 @@ We will create and save at least **two key Blender files**:
 
 ---
 
-## Step 3: Locate and Import Your `.duf` File
+## Step 2: Locate and Import Your `.duf` File
 
 The **Daz Importer** panel uses a simplified file browser that lacks many of the configuration checkboxes shown in the Easy Import panel.  
 That’s intentional—we want **maximum manual control**, and we’ll address each element individually as needed.
@@ -109,7 +109,7 @@ That’s intentional—we want **maximum manual control**, and we’ll address e
 
 ---
 
-## Step 4: Rig Visibility & Morph Preparation
+## Step 3: Rig Visibility & Morph Preparation
 
 ### Optional Rig Cleanup
 
@@ -124,7 +124,7 @@ Regardless of whether you delete them:
 
 ---
 
-## Step 5: Importing Morphs in Blender
+## Step 4: Importing Morphs in Blender
 
 Now we’ll begin importing morphs into the character mesh using the Diffeomorphic panel.
 
