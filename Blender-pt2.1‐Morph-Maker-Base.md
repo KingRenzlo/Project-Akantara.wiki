@@ -246,6 +246,8 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 4. Save the file to your `OBJs/` folder.
 
+> 💾 *Pro Tip:* Create and save an **OBJ Export Preset** in Blender with `Apply Modifiers` and `Keep Vertex Order` enabled — this ensures every morph export stays consistent and ready for Unreal.
+
 > Repeat this process for **each morph** you want to export. Only **one morph should be active at a time** during each export.
 
 ---
