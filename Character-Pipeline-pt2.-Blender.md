@@ -54,7 +54,7 @@ We will create and save at least **two key Blender files**:
 
 ---
 
-### Critical Notes:
+### ‼️Critical Notes:
 
 - This process is **very delicate**.  
 - The **order of operations must be followed exactly** or the pipeline **will break**.
