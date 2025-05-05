@@ -126,3 +126,5 @@ Each `.blend` file serves a unique purpose, and they must be preserved in that o
 > Every challenge you overcome here makes you sharper, faster, and more unstoppable.
 
 > **You’ve already proven you’re capable. Now finish it.**
+
+➡️ [Let's Do This  →](Character-Pipeline-pt2.0-Blender)
