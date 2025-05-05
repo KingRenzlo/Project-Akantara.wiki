@@ -33,12 +33,12 @@ This lesson uses some paid tools to ensure best results and quality.
 
 ## 🔁 High-Level Pipeline Stages
 
-1. [**Daz Studio** → Character Shaping, Genitalia, & Export](Character-Pipeline-pt1.-Daz-Studio)
-2. [**Blender** → Mesh Cleanup, Morphs, Rigging, Hair, FBX Export](Character-Pipeline-pt2.-Blender)
-3. [**Unreal Engine 5** → Import, Animation, Retargeting, Materials](Character-Pipeline-pt03.-Unreal-Engine-5)
+1. [**Daz Studio** → Character Shaping, Genitalia, & Export](Character-Pipeline-pt1.0-Daz-Studio)
+2. [**Blender** → Mesh Cleanup, Morphs, Rigging, Hair, FBX Export](Character-Pipeline-pt2.0-Blender)
+3. [**Unreal Engine 5** → Import, Animation, Retargeting, Materials](Character-Pipeline-pt03.0-Unreal-Engine-5)
 
 ---
 
 ## ✅ Ready to Begin?
 
-➡️ [**Start the Pipeline → Daz Studio Setup**](Character-Pipeline-pt1.-Daz-Studio)
+➡️ [**Start the Pipeline → Daz Studio Setup**](Character-Pipeline-pt1.0-Daz-Studio)
