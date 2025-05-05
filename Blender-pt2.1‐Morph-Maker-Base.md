@@ -160,3 +160,47 @@ Before merging geografts, we need to import any custom morphs specific to the **
 5. Select all `.dsf` files you want and click **OK**.
 
 > ✅ You can now test that these morphs appear as **Shape Keys** under the green triangle tab (**Object Data Properties**).
+# 🔗 Merging Geografts into the Base Mesh (Blender)
+
+Once all desired morphs have been imported into both the **base mesh** and the **geograft mesh**, it's time to **merge them together** so the character becomes a single unified mesh for export and morph baking.
+
+---
+
+## Step 1: Locate the Geograft and Base Mesh
+
+1. In the **Outliner**, locate your **geograft mesh** (e.g., genitals).
+   - It will usually be nested under its own rig hierarchy.
+   - You may need to expand the rig structure to find the actual **orange triangle mesh object**.
+
+2. Also identify the **base character mesh** (this should already be visible).
+
+---
+
+## Step 2: Merge Geografts
+
+1. In **Object Mode**, select the **geograft mesh** first.
+2. Hold **Ctrl** and **select the base mesh second**.
+
+> Blender uses the *last selected* object as the active target for merging.
+
+3. With both selected, go to the **Daz Importer tab → Finishing section**.
+4. Click **“Merge Geografts”**.
+5. In the popup window:
+   - **Uncheck “Merge UV layers”** (we will control this manually later for final export consistency).
+   - Click **OK**.
+
+---
+
+## Step 3: Verify the Merge
+
+- The geograft mesh should now **disappear** from the Outliner.
+- The base mesh should now visibly include the geograft’s geometry.
+- Select the base mesh, go to the **green triangle tab** (Object Data Properties), and test a few **Shape Keys**.
+  - Ensure that both base morphs and geograft morphs (if imported) are still functional.
+
+---
+
+> If all looks correct — the mesh is unified, morphs are working, and no visible seams exist — you’ve successfully merged the geograft!
+
+---
+
