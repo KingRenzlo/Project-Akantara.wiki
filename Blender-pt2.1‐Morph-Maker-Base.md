@@ -29,7 +29,7 @@ Before you open Blender, it’s essential to set up a well-organized project dir
 │       ├── GP_WidthAdjust.dsf
 │       └── GP_DepthSmooth.dsf
 │
-├── 📁 OBJs/                     ← OBJ exports for morph targets
+├── 📁 MORPH_OBJs/               ← OBJ exports for morph targets
 ├── 📁 FBX_Exports/              ← Final FBX files for Unreal
 ├── 📁 Textures/                 ← Consolidated texture files for UE5
 └── 📁 Reference/                ← Notes, screenshots, guides, and logs
