@@ -104,3 +104,67 @@ That’s intentional—we want **maximum manual control**, and we’ll address e
 3. Click the `.duf` file and press **"Import"**.
 
 > Your character will now load into Blender using the base import settings. Next, we’ll fine-tune cleanup, geograft merging, and morph preparation.
+
+---
+
+## Step 5: Rig Visibility & Morph Preparation
+
+### Optional Rig Cleanup
+
+If you're **not planning on using the rig for the geografts** (e.g., genitals), you may go ahead and **delete the genital rig** now to simplify the scene.
+
+> This helps avoid clutter when we convert to the UE5 skeleton with Magic Bones later.
+
+Regardless of whether you delete them:
+
+- **Hide all rigs** in the viewport for clarity.  
+  You can do this by clicking the eye icon next to each rig in the **Outliner**.
+
+---
+
+## Step 6: Importing Morphs
+
+Now we’ll begin importing morphs into the character mesh.
+
+1. Select your **character mesh** in the **Outliner**.
+2. In the right sidebar, return to the **Daz Importer** tab.
+3. Expand the section labeled **Morphs** under **Global Settings**.
+
+4. You will see a list of morph types, each grouped by category.
+
+---
+
+### ✅ Select & Import the Following Morph Groups:
+
+- **Units**  
+  - All will be selected (Expressions, Visemes, FACS Units, FACS Expressions)  
+  - Just click **OK** to import
+
+- **JCMs** *(Joint Corrective Morphs)*  
+  - Check this box and import
+
+- **Flexions** *(Muscle & movement helpers)*  
+  - Check this box and import
+
+- **Custom Morphs**  
+  - These are your **user-defined morphs** — any face, body, or character-specific sliders
+
+> At this time, we will **skip body morphs**, as those will be handled separately for character creation and final sculpting stages.
+
+---
+
+## ⭐ Tip: How to Organize Morphs in Daz Studio Before Export
+
+To easily manage and locate morphs for export:
+
+1. In **Daz Studio**, go to the **Parameters tab**.
+2. Locate the morphs you want to use.
+3. Click the **heart icon** next to each morph to **"favorite"** them.
+4. These morphs will now appear under:
+5. You can now export only your **favorited morphs**, making the Diffeomorphic import menu cleaner and more focused.
+
+> This is especially useful when selecting Custom Morphs for facial expressions, character presets, or gameplay-specific shaping options.
+
+---
+
+Once your selected morphs are imported, you're ready to move forward with mesh cleanup and merging geografts to the body.
