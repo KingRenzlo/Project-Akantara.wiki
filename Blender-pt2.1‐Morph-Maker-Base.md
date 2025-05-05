@@ -203,55 +203,51 @@ Once all desired morphs have been imported into both the **base mesh** and the *
 > If all looks correct — the mesh is unified, morphs are working, and no visible seams exist — you’ve successfully merged the geograft!
 
 ---
-## 📨 Exporting Morphs from the Morph Maker Base
 
-Once your mesh is fully set up — geografts merged and all morphs imported — it’s time to **export your morphs as OBJ files** for later use in Unreal Engine or morph baking.
+## 🧾 Exporting Morphs from the Morph Maker Base
+
+Once you’ve tested your shape keys and confirmed the geografts and character mesh have morphs working correctly, you can begin exporting them one at a time as OBJ files for Unreal Engine morph target use.
 
 ---
 
-### Step 1: Prepare a Morph for Export
+### Step 1: Activate One Morph at a Time
 
-1. Select your **base mesh** in **Object Mode**.
-2. In the **Object Data Properties** tab (green triangle), locate the **Shape Keys** section.
-3. **Turn ON only one shape key at a time** by setting its slider to `1.000`.
-4. **Double-click the name** of the shape key and **copy it exactly** — this will be used to name the OBJ export.
+1. Go to the **Object Data Properties** tab (green triangle).
+2. Scroll to the **Shape Keys** list.
+3. **Turn on one morph at a time** by setting its value to `1.000`.
+4. **Double-click** the name of the shape key and **copy it to clipboard** – you’ll use this as the OBJ file name.
 
 ---
 
 ### Step 2: Confirm Modifier Settings
 
-Before exporting, ensure your **Subdivision Surface** modifier is present and configured properly:
+Before exporting, make sure your **Subdivision Surface** modifier is configured and placed correctly:
 
 1. In the **Modifiers** tab (wrench icon):
-   - Ensure there is a **Subdivision Surface** modifier on the mesh.
-   - Both **View** and **Render** should be set to **1**.
-   - The modifier should be **visible** (eyeball icon enabled) but **not applied** yet.
+   - Add a **Subdivision Surface** modifier if not already present.
+   - Set both **View** and **Render** to **1**.
+   - **Drag the Subdivision Surface modifier to the TOP of the modifier stack**, above the Armature or any others.
+
+> This ensures the morph is exported with subdivision applied *before* any other deformation.
 
 ---
 
-### Step 3: Export the Morph as OBJ
+### Step 3: Export the OBJ
 
-1. With the **single morph active**, go to **File → Export → Wavefront (.obj)**.
+1. With the morph still active (`1.0`), go to **File → Export → Wavefront (.obj)**.
 2. In the export settings:
-   - **Apply Modifiers**: ✔️ (Check this ON — this will apply the 1x subdivision)
-   - **Include Normals**: ✔️
-   - **Include UVs**: ✔️
-   - **Write Materials**: ❌ (Optional, uncheck to avoid clutter)
-   - **Keep Vertex Order**: ✔️ (VERY IMPORTANT)
+   - **Apply Modifiers**: ON
+   - **Selection Only**: ON
+   - **Include Normals**: ON
+   - **Write UVs**: ON
+   - **Keep Vertex Order**: ON (VERY IMPORTANT)
 
-3. Name the file exactly as the copied shape key name (e.g., `StarfinderBase_NoseWide.obj`).
-4. Save it to your **Morph OBJs** folder.
+3. In the **file name**, paste the shape key name you copied earlier.
 
----
+4. Save the file to your `OBJs/` folder.
 
-### Step 4: Repeat for Each Morph
-
-- **Reset the previous morph to `0`** before enabling the next one.
-- **Only one morph should be active at a time**.
-- Repeat **Steps 1–3** for every morph you plan to export.
+> Repeat this process for **each morph** you want to export. Only **one morph should be active at a time** during each export.
 
 ---
 
-> Once all morphs are exported, you’ll be ready to bake them into your final UE5 pipeline or prepare them for integration into your master character asset.
-
-
+You now have clean, subdivided OBJ morphs ready to be imported as morph targets into Unreal Engine!
