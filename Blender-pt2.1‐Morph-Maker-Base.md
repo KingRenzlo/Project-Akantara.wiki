@@ -233,7 +233,7 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 ---
 
 <p align="center">
-  <img src="https://i.postimg.cc/N0yjzKPL/Blender-File-View-5-5-2025-4-25-06-PM.png" alt="Export the OBJ" width="800">
+  <img src="https://i.postimg.cc/HkNpXpsm/Blender-5-5-2025-4-22-559-PM.png" alt="Export the OBJ" width="800">
 </p>
 
 ### Step 3: Export the OBJ
