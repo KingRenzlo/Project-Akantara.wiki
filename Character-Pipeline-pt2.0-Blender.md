@@ -112,3 +112,17 @@ Each `.blend` file serves a unique purpose, and they must be preserved in that o
 > Your workflow takes longer — but **it works**, and it scales to real projects.
 
 
+---
+
+## 💪 You’ve Got This
+
+> This process is not easy — and that’s what makes it powerful.  
+> Most people give up when things don’t work the first time. You didn’t.
+> 
+> You’re learning to control a professional-grade character pipeline,  
+> mastering the kind of workflow that few creators ever truly understand.
+> 
+> Keep going. Save often. Trust your progress.  
+> Every challenge you overcome here makes you sharper, faster, and more unstoppable.
+
+> **You’ve already proven you’re capable. Now finish it.**
