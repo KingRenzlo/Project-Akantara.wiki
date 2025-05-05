@@ -6,7 +6,7 @@ This section covers the Blender phase of the character pipeline, beginning with 
 
 ---
 
-## !!Version Compatibility!!
+## ♦️Version Compatibility!
 
 To ensure morphs, geografts, and vertex counts behave consistently:
 
@@ -28,7 +28,7 @@ This version pairing ensures:
 
 ---
 
-### !!Understanding the Workflow!!
+## 🏭Understanding the Workflow!
 
 Before diving into the Blender workflow, it's critical to understand the structure and logic behind the steps we’re about to take.
 
