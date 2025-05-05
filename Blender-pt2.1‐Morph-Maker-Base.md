@@ -203,4 +203,55 @@ Once all desired morphs have been imported into both the **base mesh** and the *
 > If all looks correct — the mesh is unified, morphs are working, and no visible seams exist — you’ve successfully merged the geograft!
 
 ---
+## 📨 Exporting Morphs from the Morph Maker Base
+
+Once your mesh is fully set up — geografts merged and all morphs imported — it’s time to **export your morphs as OBJ files** for later use in Unreal Engine or morph baking.
+
+---
+
+### Step 1: Prepare a Morph for Export
+
+1. Select your **base mesh** in **Object Mode**.
+2. In the **Object Data Properties** tab (green triangle), locate the **Shape Keys** section.
+3. **Turn ON only one shape key at a time** by setting its slider to `1.000`.
+4. **Double-click the name** of the shape key and **copy it exactly** — this will be used to name the OBJ export.
+
+---
+
+### Step 2: Confirm Modifier Settings
+
+Before exporting, ensure your **Subdivision Surface** modifier is present and configured properly:
+
+1. In the **Modifiers** tab (wrench icon):
+   - Ensure there is a **Subdivision Surface** modifier on the mesh.
+   - Both **View** and **Render** should be set to **1**.
+   - The modifier should be **visible** (eyeball icon enabled) but **not applied** yet.
+
+---
+
+### Step 3: Export the Morph as OBJ
+
+1. With the **single morph active**, go to **File → Export → Wavefront (.obj)**.
+2. In the export settings:
+   - **Apply Modifiers**: ✔️ (Check this ON — this will apply the 1x subdivision)
+   - **Include Normals**: ✔️
+   - **Include UVs**: ✔️
+   - **Write Materials**: ❌ (Optional, uncheck to avoid clutter)
+   - **Keep Vertex Order**: ✔️ (VERY IMPORTANT)
+
+3. Name the file exactly as the copied shape key name (e.g., `StarfinderBase_NoseWide.obj`).
+4. Save it to your **Morph OBJs** folder.
+
+---
+
+### Step 4: Repeat for Each Morph
+
+- **Reset the previous morph to `0`** before enabling the next one.
+- **Only one morph should be active at a time**.
+- Repeat **Steps 1–3** for every morph you plan to export.
+
+---
+
+> Once all morphs are exported, you’ll be ready to bake them into your final UE5 pipeline or prepare them for integration into your master character asset.
+
 
