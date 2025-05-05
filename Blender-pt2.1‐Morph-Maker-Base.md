@@ -138,10 +138,10 @@ Regardless of whether you delete them:
 
 * **Facial Animations**  
   - Units, Expressions, Visemes, FACS Units, and FACS Expressions
-  - Just click **OK** in each to import 
 * **JCMs** *(Joint Corrective Morphs)*
 * **Flexions** *(Muscle & movement helpers)*
 * **Custom Morphs** *(Your exported Character and Shaping`.dsf` files we made folders for earlier)*
+- Just click **OK** in each to import 
 
 Once done:
 
