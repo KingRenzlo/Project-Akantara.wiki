@@ -28,7 +28,7 @@ This version pairing ensures:
 
 ---
 
-### Step 1: Understanding the Workflow
+### !!Understanding the Workflow!!
 
 Before diving into the Blender workflow, it's critical to understand the structure and logic behind the steps we’re about to take.
 
