@@ -84,3 +84,22 @@ If you want to create a **custom folder of morphs** to import using “**Import 
 - In the folder that opens, locate the `.dsf` file associated with your morph.
 - **Copy** that file to a custom folder where you’re organizing morphs for export.  
   Example:
+
+
+---
+
+## ▶️ Import the Morphs into Blender
+
+Once your `.dsf` files are copied:
+
+1. In **Blender**, go to the **Daz Importer tab → Morphs section**.
+2. Click **“Import Custom Morphs”**.
+3. Navigate to the folder you created (e.g., `C:\MyMorphs\`).
+4. Click **OK**.
+
+✅ Blender will import **only the morphs** in that folder — nothing else.
+
+---
+
+> This is the **official and clean method** for selectively importing morphs without loading everything from your Daz library.
+> It gives you **precise control** over which morphs are included in your project.
