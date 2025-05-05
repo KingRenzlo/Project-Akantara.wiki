@@ -141,7 +141,7 @@ Regardless of whether you delete them:
 * **JCMs** *(Joint Corrective Morphs)*
 * **Flexions** *(Muscle & movement helpers)*
 * **Custom Morphs** *(Your exported Character and Shaping`.dsf` files we made folders for earlier)*
-- Just click **OK** in each to import 
+> Just click **OK** in each to import 
 
 Once done:
 
