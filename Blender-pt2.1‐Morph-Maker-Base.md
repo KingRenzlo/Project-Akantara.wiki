@@ -148,8 +148,6 @@ Once done:
 * Select your **base mesh** and test the **shape keys** in the **Object Data Properties** panel.
 * Then select the **geograft mesh**, and test that its shape keys are also present and working correctly.
 
-**
-
 ---
 ## ⏯ Importing Custom Morphs for the Geograft Mesh
 
