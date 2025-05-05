@@ -145,18 +145,21 @@ We recommend creating a **dedicated folder structure** like this:
 
 ```plaintext
 📁 Morphs/
-├── 📁 CharacterMorphs/
-│   ├── BodyMass01.dsf
+├── 📁 CharacterMorphs/       ← One morph = one full character
+│   ├── StarfinderBase.dsf
+│   ├── Barbarian001.dsf
+│   ├── Jade.dsf
+│   └── Venn.dsf
+│
+├── 📁 ShapingMorphs/         ← Any full or partial body sliders
 │   ├── BustNarrow.dsf
-│   └── JawWide.dsf
+│   ├── SpineCurveA.dsf
+│   ├── ElfTorso.dsf
+│   └── HeroicShoulders.dsf
 │
-├── 📁 GeograftMorphs/
-│   ├── GP_ShapeSmooth.dsf
-│   ├── GP_AnatomyScale.dsf
-│   └── GP_DepthAdjust.dsf
-│
-└── 📁 ShapingMorphs/
-    ├── HeroicShoulders.dsf
-    ├── ElfTorso.dsf
-    └── SpineCurveB.dsf
+└── 📁 GeograftMorphs/        ← Only for anatomy geograft meshes
+    ├── GP_Length.dsf
+    ├── GP_WidthAdjust.dsf
+    └── GP_DepthSmooth.dsf
+
 
