@@ -136,35 +136,29 @@ Regardless of whether you delete them:
 
 ### ✅ Select & Import the Following Morph Groups (One at a Time):
 
-* **Expressions**
-* **Visemes**
-* **FACS Units**
-* **FACS Expressions**
+* **Facial Animations**  
+  - Units, Expressions, Visemes, FACS Units, and FACS Expressions
+  - Just click **OK** in each to import 
 * **JCMs** *(Joint Corrective Morphs)*
 * **Flexions** *(Muscle & movement helpers)*
 * **Custom Morphs** *(Your exported Character and Shaping`.dsf` files we made folders for earlier)*
-
-> After each import, click **OK**. Do not try to import all at once — they are processed individually.
 
 Once done:
 
 * Select your **base mesh** and test the **shape keys** in the **Object Data Properties** panel.
 * Then select the **geograft mesh**, and test that its shape keys are also present and working correctly.
 
-⏯ Importing Custom Morphs for the Geograft Mesh
-
-Before merging geografts, we need to import any custom morphs specific to the geograft mesh.
-
-In the Outliner, locate and select the geograft mesh (e.g., genitals).
-
-With it selected, go to the Daz Importer → Morphs section.
-
-Click Import Custom Morphs.
-
-In the file dialog that appears, navigate to your GeograftMorphs folder.
-
-Select all .dsf files you want and click OK.
-
-You can now test that these morphs appear as shape keys under the green triangle tab (Object Data Properties).
+**
 
 ---
+## ⏯ Importing Custom Morphs for the Geograft Mesh
+
+Before merging geografts, we need to import any custom morphs specific to the **geograft mesh**.
+
+1. In the **Outliner**, locate and select the **geograft mesh** (e.g., genitals).
+2. With it selected, go to the **Daz Importer → Morphs** section in the right sidebar.
+3. Click **Import Custom Morphs**.
+4. In the file dialog that appears, navigate to your `📁 GeograftMorphs` folder.
+5. Select all `.dsf` files you want and click **OK**.
+
+> ✅ You can now test that these morphs appear as **Shape Keys** under the green triangle tab (**Object Data Properties**).
