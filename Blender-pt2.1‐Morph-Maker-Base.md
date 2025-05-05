@@ -98,7 +98,7 @@ That’s intentional—we want **maximum manual control**, and we’ll address e
 
 > You may receive warnings like **"Some assets could not be converted to HD"** or **"Assets not found"**. These are safe to ignore as long as your character loads correctly.
 
-##Once imported:
+## Once imported:
 
 * You will see **two collections** in the Outliner: one for the base character and one labeled **HD**.
 * Expand the collections. Delete everything under the **HD collection**.
