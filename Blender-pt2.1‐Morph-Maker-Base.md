@@ -232,6 +232,10 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 ---
 
+<p align="center">
+  <img src="https://i.postimg.cc/N0yjzKPL/Blender-File-View-5-5-2025-4-25-06-PM.png" alt="Export the OBJ" width="800">
+</p>
+
 ### Step 3: Export the OBJ
 
 1. With the morph still active (`1.0`), go to **File → Export → Wavefront (.obj)**.
@@ -252,4 +256,5 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 ---
 
-You now have clean, subdivided OBJ morphs ready to be imported as morph targets into Unreal Engine!
+🎉 You now have clean, subdivided OBJ morphs ready to be imported as morph targets into Unreal Engine!
+
