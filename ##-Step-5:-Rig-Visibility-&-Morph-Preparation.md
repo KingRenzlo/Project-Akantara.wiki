@@ -51,7 +51,7 @@ Now we’ll begin importing morphs into the character mesh using the Diffeomorph
 
 To make custom morphs show up in the Diffeomorphic importer, you must **explicitly assign them to export**. Favoriting them is **not enough**.
 
-### ✅ The Only Reliable Way:
+### ⭐ The Only Reliable Way:
 
 1. In **Daz Studio**, go to:  
    `Edit → Figure → Morphs → Morph Transfer Settings`
