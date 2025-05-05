@@ -1,165 +1,35 @@
-
 # 🧬 PHASE I: Creating Our "Morph Maker" Base
 
-## Step 1: Begin in Blender
-
-1. Open a **new blank project** in **Blender 2.93 LTS**.
-2. In the default scene, **delete the default cube** (select it and press `X`, then confirm).
-
-3. On the **right side of the 3D viewport**, open the sidebar (`N` key if it's hidden).
-
-4. Look for the tab labeled **"Daz Importer"** – this appears only if **Diffeomorphic is installed correctly**.
-
-5. Click on the **Daz Importer** tab to open its tools panel.
-
-6. At the top of this panel, click **"Import Daz"** to bring up the file browser.
-
-> This will allow you to select and import your `.duf` file previously exported from Daz Studio.
-
 ---
 
-## Step 2: Locate and Import Your `.duf` File
+## 📁 Project Folder Setup – Start Clean, Stay Sane
 
-The **Daz Importer** panel uses a simplified file browser that lacks many of the configuration checkboxes shown in the Easy Import panel.  
-That’s intentional—we want **maximum manual control**, and we’ll address each element individually as needed.
+Before you open Blender, it’s essential to set up a well-organized project directory. This keeps all your character files, morphs, exports, and work stages tidy — and avoids confusion as the pipeline grows more complex.
 
-1. In the **Blender file view**, navigate to the location of your **Diffeomorphic-exported `.duf` file**.
-
-   - If you recently copied the file path from Daz Studio, you can **paste it directly** into Blender’s file path field.
-   - If you don’t remember the location:
-     - Go back into **Daz Studio**
-     - Click **File → Save As** (this opens the current working directory)
-     - **Copy the file path**
-     - Close the Save As window
-     - Return to Blender and paste the path into the file browser
-
-2. Locate your character’s `.duf` file.
-
-3. Click the `.duf` file and press **"Import"**.
-
-> Your character will now load into Blender using the base import settings. Next, we’ll fine-tune cleanup, geograft merging, and morph preparation.
-
----
-
-## Step 3: Rig Visibility & Morph Preparation
-
-### Optional Rig Cleanup
-
-If you're **not planning on using the rig for the geografts** (e.g., genitals), you may go ahead and **delete the genital rig** now to simplify the scene.
-
-> This helps avoid clutter when we convert to the UE5 skeleton with Magic Bones later.
-
-Regardless of whether you delete them:
-
-- **Hide all rigs** in the viewport for clarity.  
-  You can do this by clicking the eye icon next to each rig in the **Outliner**.
-
----
-
-## Step 4: Importing Morphs in Blender
-
-Now we’ll begin importing morphs into the character mesh using the Diffeomorphic panel.
-
-1. Select your **character mesh** in the **Outliner**.
-2. In the right sidebar, go to the **Daz Importer** tab.
-3. Expand **Morphs** under **Global Settings**.
-
-4. You’ll see a series of grouped morph categories.
-
----
-
-### ✅ Select & Import the Following Morph Groups:
-
-- **Units**  
-  - All units (Expressions, Visemes, FACS Units, FACS Expressions) will be selected  
-  - Just click **OK** to import
-
-- **JCMs** *(Joint Corrective Morphs)*  
-  - Check the box and import
-
-- **Flexions** *(Muscle & movement helpers)*  
-  - Check the box and import
-
-- **Custom Morphs**  
-  - These are morphs you manually added in Daz Studio  
-  - See the instructions below to set this up correctly
-
-> We will **skip body morphs** at this time. Those will be brought in separately for character creation in Unreal.
-
----
-
-## ⭐ Add Custom Morphs in Daz Studio (Proper Way)
-
----
-
-### ✅ How to Find and Export Specific Morph `.dsf` Files from Daz for Use in Blender (Diffeomorphic)
-
-If you want to create a **custom folder of morphs** to import using “**Import Custom Morphs**” in Blender, here is the **correct and reliable process**:
-
----
-
-### 🔹 Step 1: Locate the Morph in Daz Studio
-
-- Open the **Parameters** or **Shaping** tab.
-- Find the **exact morph** you want to export.
-
----
-
-### 🔹 Step 2: Open Parameter Settings
-
-- Click the **gear icon** next to the morph slider.
-- Choose **“Parameter Settings…”** from the dropdown menu.
-
----
-
-### 🔹 Step 3: Find the Source `.dsf` File
-
-- In the **Parameter Settings** window, scroll to the **bottom**.
-- Look for the **“Asset”** section.
-- Click the **`...` button** next to the path to open the morph’s source folder.
-
----
-
-### 🔹 Step 4: Copy the `.dsf` File
-
-- In the folder that opens, locate the `.dsf` file associated with your morph.
-- **Copy** that file to a custom folder where you’re organizing morphs for export.  
-  Example:
-
-
----
----
-
-## ▶️ Importing Custom Morphs (Base, Geografts & Shaping)
-
-To preserve morph functionality for both your **base character** and any **geograft meshes** (e.g., genitals), you'll need to import custom morphs **per object**.  
-This also includes **shaping morphs** used for character design and creation in-game.
-
----
-
-### 🗂️ Organizing Your Morph File Structure
-
-Keeping your `.dsf` morph files organized is critical for clarity, reusability, and avoiding cross-contamination between character parts.
-
-We recommend creating a **dedicated folder structure** like this:
+### ✅ Recommended Folder Structure:
 
 ```plaintext
-📁 Morphs/
-├── 📁 CharacterMorphs/       ← One morph = one full character
-│   ├── StarfinderBase.dsf
-│   ├── Barbarian001.dsf
-│   ├── Jade.dsf
-│   └── Venn.dsf
+📁 Akantara_CharacterPipeline/
+├── 📁 BlenderFiles/             ← All working .blend files (Base, MorphMaker, ExportPrep, etc.)
+├── 📁 Morphs/
+│   ├── 📁 CharacterMorphs/       ← One morph = one full character shape
+│   │   ├── StarfinderBase.dsf
+│   │   ├── Barbarian001.dsf
+│   │   ├── Jade.dsf
+│   │   └── Venn.dsf
+│   │
+│   ├── 📁 ShapingMorphs/         ← Generic body/face shaping morphs (sliders, tweaks)
+│   │   ├── BustNarrow.dsf
+│   │   ├── SpineCurveA.dsf
+│   │   ├── ElfTorso.dsf
+│   │   └── HeroicShoulders.dsf
+│   │
+│   └── 📁 GeograftMorphs/        ← Only for anatomy geograft meshes
+│       ├── GP_Length.dsf
+│       ├── GP_WidthAdjust.dsf
+│       └── GP_DepthSmooth.dsf
 │
-├── 📁 ShapingMorphs/         ← Any full or partial body sliders
-│   ├── BustNarrow.dsf
-│   ├── SpineCurveA.dsf
-│   ├── ElfTorso.dsf
-│   └── HeroicShoulders.dsf
-│
-└── 📁 GeograftMorphs/        ← Only for anatomy geograft meshes
-    ├── GP_Length.dsf
-    ├── GP_WidthAdjust.dsf
-    └── GP_DepthSmooth.dsf
-
-
+├── 📁 OBJs/                     ← OBJ exports for morph targets
+├── 📁 FBX_Exports/              ← Final FBX files for Unreal
+├── 📁 Textures/                 ← Consolidated texture files for UE5
+└── 📁 Reference/                ← Notes, screenshots, guides, and logs
