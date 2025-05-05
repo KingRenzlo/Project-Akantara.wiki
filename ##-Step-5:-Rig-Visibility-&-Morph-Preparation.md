@@ -49,32 +49,38 @@ Now we’ll begin importing morphs into the character mesh using the Diffeomorph
 
 ## ⭐ Add Custom Morphs in Daz Studio (Proper Way)
 
-To make custom morphs show up in the Diffeomorphic importer, you must **explicitly assign them to export**. Favoriting them is **not enough**.
+---
 
-### ✅ The Only Reliable Way:
+## ✅ How to Find and Export Specific Morph `.dsf` Files from Daz for Use in Blender (Diffeomorphic)
 
-1. In **Daz Studio**, go to:  
-   `Edit → Figure → Morphs → Morph Transfer Settings`
-
-2. In the popup window:
-   - Click **“Add Morph”**
-   - A list of **all morphs** will appear — check the boxes for any morphs you want to export
-   - Click **Accept**
-
-3. Now go to:  
-   `File → Save As → Support Asset → Morph Asset(s)`
-
-4. Fill in the dialog:
-   - Choose a **vendor name** and **product name** (this creates the internal path)
-   - Ensure your selected morphs are listed
-   - Save
-
-5. **Restart Daz Studio** to reload the morphs into the scene properly.
-
-6. Now, when you export your character using the **Daz to Blender** script, these morphs will be recognized and show up under **Custom Morphs** in Diffeomorphic.
-
-> ✔ This is the only consistent method for getting your gameplay or character-creation morphs from Daz into Blender via Diffeomorphic.
+If you want to create a **custom folder of morphs** to import using “**Import Custom Morphs**” in Blender, here is the **correct and reliable process**:
 
 ---
 
-Once your selected morphs are imported, you're ready to begin **geograft merging** and **mesh preparation**.
+### 🔹 Step 1: Locate the Morph in Daz Studio
+
+- Open the **Parameters** or **Shaping** tab.
+- Find the **exact morph** you want to export.
+
+---
+
+### 🔹 Step 2: Open Parameter Settings
+
+- Click the **gear icon** next to the morph slider.
+- Choose **“Parameter Settings…”** from the dropdown menu.
+
+---
+
+### 🔹 Step 3: Find the Source `.dsf` File
+
+- In the **Parameter Settings** window, scroll to the **bottom**.
+- Look for the **“Asset”** section.
+- Click the **`...` button** next to the path to open the morph’s source folder.
+
+---
+
+### 🔹 Step 4: Copy the `.dsf` File
+
+- In the folder that opens, locate the `.dsf` file associated with your morph.
+- **Copy** that file to a custom folder where you’re organizing morphs for export.  
+  Example:
