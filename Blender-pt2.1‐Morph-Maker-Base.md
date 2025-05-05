@@ -34,8 +34,6 @@ Before launching Blender, you’ll need to extract and organize your morph `.dsf
 > Setting up your project like this ensures everything stays **organized and easy to navigate**, helping you manage the **complexity of this pipeline** as it evolves.
 > You’ll use these folders to store all working Blender files, exported morph OBJs, and final FBX files for Unreal — keeping your assets clean and traceable at every stage.
 
-> Setting up your project like this ensures everything stays **organized and easy to navigate**, helping you manage the **complexity of this pipeline** as it evolves.
-
 ```plaintext
 📁 Akantara_CharacterPipeline/
 ├── 📁 BlenderFiles/             ← All working .blend files (Base, MorphMaker, ExportPrep, etc.)
@@ -96,9 +94,21 @@ That’s intentional—we want **maximum manual control**, and we’ll address e
 
 2. Locate your character’s `.duf` file.
 
-3. Click the `.duf` file and press **"Import"**.
+3. Click the `.duf` file and press **"Import Daz"**.
 
-> Your character will now load into Blender using the base import settings. Next, we’ll fine-tune cleanup, geograft merging, and morph preparation.
+> You may receive warnings like **"Some assets could not be converted to HD"** or **"Assets not found"**. These are safe to ignore as long as your character loads correctly.
+
+Once imported:
+
+* You will see **two collections** in the Outliner: one for the base character and one labeled **HD**.
+* Expand the collections. Delete everything under the **HD collection**.
+* You should now have only:
+
+  * Your base mesh
+  * The base rig
+  * Any geograft mesh and rig
+
+> This leaves us with the proper base to build our Morph Maker file.
 
 ---
 
@@ -122,48 +132,39 @@ Regardless of whether you delete them:
 1. Select your **character mesh** in the **Outliner**.
 2. In the right sidebar, go to the **Daz Importer** tab.
 3. Expand **Morphs** under **Global Settings**.
-4. You’ll see a series of grouped morph categories.
+4. You’ll see a list of morph categories. Import them one at a time:
 
-### ✅ Select & Import the Following Morph Groups:
+### ✅ Select & Import the Following Morph Groups (One at a Time):
 
-* **Units**
-
-  * All units (Expressions, Visemes, FACS Units, FACS Expressions) will be selected
-  * Just click **OK** to import
-
+* **Expressions**
+* **Visemes**
+* **FACS Units**
+* **FACS Expressions**
 * **JCMs** *(Joint Corrective Morphs)*
-
-  * Check the box and import
-
 * **Flexions** *(Muscle & movement helpers)*
+* **Custom Morphs** *(Your exported Character and Shaping`.dsf` files we made folders for earlier)*
 
-  * Check the box and import
+> After each import, click **OK**. Do not try to import all at once — they are processed individually.
 
-* **Custom Morphs**
+Once done:
 
-  * These are morphs you manually added in Daz Studio
-  * Use the organized folder structure above to select only what you need
+* Select your **base mesh** and test the **shape keys** in the **Object Data Properties** panel.
+* Then select the **geograft mesh**, and test that its shape keys are also present and working correctly.
 
-> We will **skip body morphs** at this time. Those will be brought in separately for character creation in Unreal.
-Step 6: Merge Geografts (Base + Genital Mesh)
+⏯ Importing Custom Morphs for the Geograft Mesh
 
-Once you've successfully imported all desired morphs for both the base mesh and any geografts, it's time to merge them:
+Before merging geografts, we need to import any custom morphs specific to the geograft mesh.
 
-In the Outliner, expand your collections to locate both the base mesh and the geograft mesh (usually under a separate collection).
+In the Outliner, locate and select the geograft mesh (e.g., genitals).
 
-Select the geograft mesh first, then Ctrl+click the base mesh to select it second.
+With it selected, go to the Daz Importer → Morphs section.
 
-In the Daz Importer tab, scroll down and expand the Finishing section.
+Click Import Custom Morphs.
 
-Click Merge Geografts.
+In the file dialog that appears, navigate to your GeograftMorphs folder.
 
-In the dialog box:
+Select all .dsf files you want and click OK.
 
-Uncheck "Merge UV Layers" (for compatibility and best practice)
+You can now test that these morphs appear as shape keys under the green triangle tab (Object Data Properties).
 
-Click OK to confirm
-
-You should now see the geograft mesh disappear from the hierarchy, and the base mesh should include all combined geometry. The genitals are now merged into the character body mesh.
-
-You can confirm everything worked by going to the Object Data Properties (green triangle icon) and scrubbing through the Shape Keys to verify morph behavior is preserved.
-
+---
