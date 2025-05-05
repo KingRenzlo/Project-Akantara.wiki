@@ -145,3 +145,25 @@ Regardless of whether you delete them:
   * Use the organized folder structure above to select only what you need
 
 > We will **skip body morphs** at this time. Those will be brought in separately for character creation in Unreal.
+Step 6: Merge Geografts (Base + Genital Mesh)
+
+Once you've successfully imported all desired morphs for both the base mesh and any geografts, it's time to merge them:
+
+In the Outliner, expand your collections to locate both the base mesh and the geograft mesh (usually under a separate collection).
+
+Select the geograft mesh first, then Ctrl+click the base mesh to select it second.
+
+In the Daz Importer tab, scroll down and expand the Finishing section.
+
+Click Merge Geografts.
+
+In the dialog box:
+
+Uncheck "Merge UV Layers" (for compatibility and best practice)
+
+Click OK to confirm
+
+You should now see the geograft mesh disappear from the hierarchy, and the base mesh should include all combined geometry. The genitals are now merged into the character body mesh.
+
+You can confirm everything worked by going to the Object Data Properties (green triangle icon) and scrubbing through the Shape Keys to verify morph behavior is preserved.
+
