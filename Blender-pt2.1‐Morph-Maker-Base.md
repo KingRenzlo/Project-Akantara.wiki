@@ -246,6 +246,22 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
    - **Write UVs**: ON
    - **Keep Vertex Order**: ON (VERY IMPORTANT)
 
+### ⚠️ Orientation Warning – Critical for Morphs
+
+> Diffeomorphic uses Blender’s default orientation (`-Y Forward, Z Up`) for general exports — but **OBJ morph targets must use `Y Forward, Z Up`** to match Daz Studio’s coordinate system and maintain vertex order.
+
+When exporting morph OBJs:
+
+- ✅ **Forward**: `Y Forward`  
+- ✅ **Up**: `Z Up`  
+- ✅ **Keep Vertex Order**: ON (**CRUCIAL**)  
+
+This ensures the exported morphs can be properly imported as shape targets in Unreal Engine or Daz without distortion.
+
+---
+
+If you use the wrong orientation (`-Y Forward`), your morph will **not apply correctly**, even if the mesh appears identical.
+
 3. In the **file name**, paste the shape key name you copied earlier.
 
 4. Save the file to your `OBJs/` folder.
