@@ -166,7 +166,7 @@ Once all desired morphs have been imported into both the **base mesh** and the *
 
 ---
 
-## Step 1: Locate the Geograft and Base Mesh
+## Step 6: Locate the Geograft and Base Mesh
 
 1. In the **Outliner**, locate your **geograft mesh** (e.g., genitals).
    - It will usually be nested under its own rig hierarchy.
@@ -176,7 +176,7 @@ Once all desired morphs have been imported into both the **base mesh** and the *
 
 ---
 
-## Step 2: Merge Geografts
+## Step 7: Merge Geografts
 
 1. In **Object Mode**, select the **geograft mesh** first.
 2. Hold **Ctrl** and **select the base mesh second**.
@@ -191,7 +191,7 @@ Once all desired morphs have been imported into both the **base mesh** and the *
 
 ---
 
-## Step 3: Verify the Merge
+## Step 8: Verify the Merge
 
 - The geograft mesh should now **disappear** from the Outliner.
 - The base mesh should now visibly include the geograft’s geometry.
@@ -210,7 +210,7 @@ Once you’ve tested your shape keys and confirmed the geografts and character m
 
 ---
 
-### Step 1: Activate One Morph at a Time
+### Step 9: Activate One Morph at a Time
 
 1. Go to the **Object Data Properties** tab (green triangle).
 2. Scroll to the **Shape Keys** list.
@@ -219,7 +219,7 @@ Once you’ve tested your shape keys and confirmed the geografts and character m
 
 ---
 
-### Step 2: Confirm Modifier Settings
+### Step 10: Confirm Modifier Settings
 
 Before exporting, make sure your **Subdivision Surface** modifier is configured and placed correctly:
 
@@ -230,7 +230,7 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 > This ensures the morph is exported with subdivision applied *before* any other deformation.
 
-### Step 3:🧩 Final Preparation Before Exporting Morph OBJs
+### Step 11:🧩 Final Preparation Before Exporting Morph OBJs
 
 Before exporting a morph:
 
@@ -244,7 +244,7 @@ Before exporting a morph:
   <img src="https://i.postimg.cc/HkNpXpsm/Blender-5-5-2025-4-22-559-PM.png" alt="Export the OBJ" width="800">
 </p>
 
-### Step 3: Export the OBJ
+### Step 12: Export the OBJ
 
 1. With the morph still active (`1.0`), go to **File → Export → Wavefront (.obj)**.
 2. In the export settings:
