@@ -230,6 +230,14 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 > This ensures the morph is exported with subdivision applied *before* any other deformation.
 
+### Step 3:🧩 Final Preparation Before Exporting Morph OBJs
+
+Before exporting a morph:
+
+    -With the **mesh selected**, press `Ctrl + A` → choose **All Transforms**  
+   - This applies **Location**, **Rotation**, and **Scale** to the mesh.
+   - It ensures the exported OBJ matches the original coordinate space.
+
 ---
 
 <p align="center">
