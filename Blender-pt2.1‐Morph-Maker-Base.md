@@ -280,5 +280,101 @@ If you use the wrong orientation (`-Y Forward`), your morph will **not apply cor
 
 ---
 
-🎉 You now have clean, subdivided OBJ morphs ready to be imported as morph targets into Unreal Engine!
+🔄 Step 13: Snap Symmetry Before Export
+Before exporting your morph OBJ:
+
+Enter Edit Mode on the base mesh
+
+Go to the Mesh menu → Snap → Symmetrize Topology
+
+This ensures perfect symmetry across the X-axis, critical for matching vertex indices during morph application
+
+Important:
+
+Once symmetry is snapped, do not save over this file
+
+Save a new copy of this file — it is now symmetry-locked and no longer suitable for importing additional Daz morphs
+
+📂 Step 14: Create Your Morph-Ready Base Mesh File
+Save the newly symmetrized version as a new .blend file
+Example: SF_MorphBase_Ready.blend
+
+This file will become your main character morph master — the base mesh used to gather, store, and export all morph targets.
+
+⬇️ Step 15: Import Your Morph OBJs
+Inside this new file:
+
+Create a new Collection in your scene called Morphs
+
+Import each OBJ morph you've exported (one at a time) into this collection
+→ Use File → Import → Wavefront (.obj)
+
+After each OBJ is imported:
+
+Select the mesh
+
+Use Blender's "Join as Shapes" (with the base selected last) to add it as a Shape Key
+
+Name each shape key clearly (e.g., Bust_Lift_A, Arms_Upper_Definition, etc.)
+
+Once all morphs are added:
+
+Save this file
+Example: SF_MorphMaster_Unstripped.blend
+
+🧩 Step 16: Finalize for Unreal Export
+At this point, your file contains:
+
+All morphs as shape keys
+
+Full rigging and weight painting
+
+Clean vertex order (60,336 after stripping)
+
+This is your master character file
+
+Before export to Unreal Engine:
+
+Enter Edit Mode
+
+Dissolve the following geometry:
+
+GP_Rectum
+
+GP_Vagina
+
+Sclera
+
+Irises
+
+Pupils
+
+Teeth
+
+Mouth
+
+(Use L to select, then X → Dissolve Vertices)
+
+Add new geometry (custom meshes) for:
+
+Eyes
+
+Mouth (including teeth, etc.)
+→ These will be your final game-ready eye and mouth assets
+
+Save as:
+SF_Character_Final.blend
+
+✅ This is your final Unreal-ready mesh.
+You can now export this character via FBX with:
+
+All morph targets included
+
+Correct vertex count
+
+Clean symmetry
+
+Game-optimized eyes and mouth
+
+
 
