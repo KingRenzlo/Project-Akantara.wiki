@@ -270,7 +270,7 @@ Before exporting a morph:
 With the morph still active (1.0), go to **File → Export → Wavefront (.obj)**
 
 #### In the export settings:
-- ✅ Apply Modifiers: ON  
+- ✅ Apply Modifiers: ON  (**VERY IMPORTANT**)
 - ✅ Selection Only: ON  
 - ✅ Include Normals: ON  
 - ✅ Write UVs: ON  
