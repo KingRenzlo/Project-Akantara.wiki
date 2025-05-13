@@ -251,8 +251,6 @@ This process locks the topology — importing further Daz morphs will no longer 
 💾 Immediately **save a new copy**, e.g.:  
 `SF_MorphBase_Ready.blend`
 
-✅ This is now your **morph-application base mesh** for OBJ morphs, not Daz morphs.
-
 ---
 
 ### 🧩 Step 12: Final Preparation Before Exporting Morph OBJs
