@@ -220,7 +220,7 @@ This ensures perfect symmetry across the X-axis, which is critical for matching 
 
 ---
 
-### 🧩 Step 12: Final Preparation Before Exporting Morph OBJs
+### 🧩 Step 10: Final Preparation Before Exporting Morph OBJs
 
 Before exporting a morph:
 
@@ -231,9 +231,9 @@ Before exporting a morph:
 
 
 
-### 💾 Step 13: Immediately **save a new copy**, e.g.:  
+### 💾 Step 11: Immediately **save a new copy**, e.g.:  
 `SF_MorphBase_Ready.blend`
-This will serve as this current morph groups Master. Any new morphs will have to be applied to the pre-geomerged version.
+This will serve as this current morph groups Master. Any new morphs will have to be applied to the Pre_Geo-Merged version.
 
 
 ## 🧾 Exporting Morphs from the Morph Maker Base
@@ -242,7 +242,7 @@ Once you’ve tested your shape keys and confirmed the geografts and character m
 
 ---
 
-### Step 10: Activate One Morph at a Time
+### Step 12: Activate One Morph at a Time
 
 1. Go to the **Object Data Properties** tab (green triangle).
 2. Scroll to the **Shape Keys** list.
@@ -251,7 +251,7 @@ Once you’ve tested your shape keys and confirmed the geografts and character m
 
 ---
 
-### Step 11: Confirm Modifier Settings
+### Step 13: Confirm Modifier Settings
 
 Before exporting, make sure your **Subdivision Surface** modifier is configured and placed correctly:
 
