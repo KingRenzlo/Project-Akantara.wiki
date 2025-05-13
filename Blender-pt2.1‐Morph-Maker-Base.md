@@ -207,9 +207,6 @@ Once all desired morphs have been imported into both the **base mesh** and the *
 🛑 Once geograft is merged, **do not save over this file.**  
 This process locks the topology — importing further Daz morphs will no longer work correctly.
 
-💾 Immediately **save a new copy**, e.g.:  
-`SF_MorphBase_Ready.blend`
-
 ---
 
 ## 🧾 Exporting Morphs from the Morph Maker Base
@@ -263,7 +260,11 @@ Before exporting a morph:
 
 ---
 
-### 📤 Step 13: Export the OBJ
+### 💾 Step 13: Immediately **save a new copy**, e.g.:  
+`SF_MorphBase_Ready.blend`
+This will serve as this current morph groups Master. Any new morphs will have to be applied to the pre-geomerged version.
+
+### 📤 Step 14: Export the OBJ
 
 With the morph still active (1.0), go to **File → Export → Wavefront (.obj)**
 
