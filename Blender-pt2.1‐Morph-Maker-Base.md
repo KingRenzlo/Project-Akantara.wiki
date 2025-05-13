@@ -209,13 +209,24 @@ This process locks the topology — importing further Daz morphs will no longer 
 
 ---
 
-## 🧾 Exporting Morphs from the Morph Maker Base
+### 🔄 Step 9: Snap Symmetry Before Export
 
-Once you’ve tested your shape keys and confirmed the geografts and character mesh have morphs working correctly, you can begin exporting them one at a time as OBJ files for Unreal Engine morph target use.
+Before exporting your morph OBJ:
+
+- Enter Edit Mode on the base mesh  
+- Go to the Mesh menu → Snap → **Symmetrize Topology**
+
+This ensures perfect symmetry across the X-axis, which is critical for matching vertex indices during morph application.
 
 ---
 
-### Step 9: Activate One Morph at a Time
+## 🧾 Exporting Morphs from the Morph Maker Base
+
+Once you’ve tested your shape keys and confirmed the geografts and character mesh have morphs working correctly and have symmetrized, you can begin exporting them one at a time as OBJ files for Unreal Engine morph target use.
+
+---
+
+### Step 10: Activate One Morph at a Time
 
 1. Go to the **Object Data Properties** tab (green triangle).
 2. Scroll to the **Shape Keys** list.
@@ -224,7 +235,7 @@ Once you’ve tested your shape keys and confirmed the geografts and character m
 
 ---
 
-### Step 10: Confirm Modifier Settings
+### Step 11: Confirm Modifier Settings
 
 Before exporting, make sure your **Subdivision Surface** modifier is configured and placed correctly:
 
@@ -234,19 +245,6 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
    - **Drag the Subdivision Surface modifier to the TOP of the modifier stack**, above the Armature or any others.
 
 > This ensures the morph is exported with subdivision applied *before* any other deformation.
-
----
-
----
-
-### 🔄 Step 11: Snap Symmetry Before Export
-
-Before exporting your morph OBJ:
-
-- Enter Edit Mode on the base mesh  
-- Go to the Mesh menu → Snap → **Symmetrize Topology**
-
-This ensures perfect symmetry across the X-axis, which is critical for matching vertex indices during morph application.
 
 ---
 
