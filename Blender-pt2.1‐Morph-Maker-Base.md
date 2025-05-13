@@ -220,6 +220,22 @@ This ensures perfect symmetry across the X-axis, which is critical for matching 
 
 ---
 
+### 🧩 Step 12: Final Preparation Before Exporting Morph OBJs
+
+Before exporting a morph:
+
+- With the **mesh selected**, press `Ctrl + A` → choose **All Transforms**  
+  → This applies Location, Rotation, and Scale to the mesh  
+  → Ensures the exported OBJ matches the original coordinate space
+
+
+
+
+### 💾 Step 13: Immediately **save a new copy**, e.g.:  
+`SF_MorphBase_Ready.blend`
+This will serve as this current morph groups Master. Any new morphs will have to be applied to the pre-geomerged version.
+
+
 ## 🧾 Exporting Morphs from the Morph Maker Base
 
 Once you’ve tested your shape keys and confirmed the geografts and character mesh have morphs working correctly and have symmetrized, you can begin exporting them one at a time as OBJ files for Unreal Engine morph target use.
@@ -248,19 +264,9 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 ---
 
-### 🧩 Step 12: Final Preparation Before Exporting Morph OBJs
-
-Before exporting a morph:
-
-- With the **mesh selected**, press `Ctrl + A` → choose **All Transforms**  
-  → This applies Location, Rotation, and Scale to the mesh  
-  → Ensures the exported OBJ matches the original coordinate space
 
 ---
 
-### 💾 Step 13: Immediately **save a new copy**, e.g.:  
-`SF_MorphBase_Ready.blend`
-This will serve as this current morph groups Master. Any new morphs will have to be applied to the pre-geomerged version.
 
 ### 📤 Step 14: Export the OBJ
 
