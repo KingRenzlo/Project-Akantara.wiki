@@ -202,6 +202,14 @@ Once all desired morphs have been imported into both the **base mesh** and the *
 
 > If all looks correct — the mesh is unified, morphs are working, and no visible seams exist — you’ve successfully merged the geograft!
 
+### ⚠️🚨 CRITICAL WARNING – DO NOT OVERWRITE 🚨⚠️
+
+🛑 Once geograft is merged, **do not save over this file.**  
+This process locks the topology — importing further Daz morphs will no longer work correctly.
+
+💾 Immediately **save a new copy**, e.g.:  
+`SF_MorphBase_Ready.blend`
+
 ---
 
 ## 🧾 Exporting Morphs from the Morph Maker Base
@@ -242,14 +250,6 @@ Before exporting your morph OBJ:
 - Go to the Mesh menu → Snap → **Symmetrize Topology**
 
 This ensures perfect symmetry across the X-axis, which is critical for matching vertex indices during morph application.
-
-### ⚠️🚨 CRITICAL WARNING – DO NOT OVERWRITE 🚨⚠️
-
-🛑 Once symmetry is snapped, **do not save over this file.**  
-This process locks the topology — importing further Daz morphs will no longer work correctly.
-
-💾 Immediately **save a new copy**, e.g.:  
-`SF_MorphBase_Ready.blend`
 
 ---
 
