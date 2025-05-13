@@ -243,9 +243,15 @@ Before exporting your morph OBJ:
 
 This ensures perfect symmetry across the X-axis, which is critical for matching vertex indices during morph application.
 
-⚠️ **Important:**  
-Once symmetry is snapped, **do not save over this file**.  
-💾 Save a **new copy** of this file — it is now symmetry-locked and no longer suitable for importing additional Daz morphs.
+### ⚠️🚨 CRITICAL WARNING – DO NOT OVERWRITE 🚨⚠️
+
+🛑 Once symmetry is snapped, **do not save over this file.**  
+This process locks the topology — importing further Daz morphs will no longer work correctly.
+
+💾 Immediately **save a new copy**, e.g.:  
+`SF_MorphBase_Ready.blend`
+
+✅ This is now your **morph-application base mesh** for OBJ morphs, not Daz morphs.
 
 ---
 
