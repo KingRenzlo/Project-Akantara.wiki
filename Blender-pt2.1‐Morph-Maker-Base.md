@@ -228,8 +228,7 @@ Before exporting a morph:
   → This applies Location, Rotation, and Scale to the mesh  
   → Ensures the exported OBJ matches the original coordinate space
 
-
-
+---
 
 ### 💾 Step 11: Immediately **save a new copy**, e.g.:  
 `SF_MorphBase_Ready.blend`
@@ -263,10 +262,6 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 > This ensures the morph is exported with subdivision applied *before* any other deformation.
 
 ---
-
-
----
-
 
 ### 📤 Step 14: Export the OBJ
 
@@ -302,8 +297,6 @@ even if the mesh appears identical.
 
 ---
 
----
-
 ### 📂 Step 14: Open Your Morph Finisher File
 
 Open the `MorphFinisher.blend` file that was saved earlier during your **Master Base Character Creation** process.
@@ -316,9 +309,6 @@ This file already includes:
 - Correct vertex count and geometry
 
 You will now begin adding morph shape keys to this file.
-
----
-
 
 ---
 
