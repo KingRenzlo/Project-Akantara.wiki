@@ -230,151 +230,139 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 > This ensures the morph is exported with subdivision applied *before* any other deformation.
 
-### Step 11:🧩 Final Preparation Before Exporting Morph OBJs
+---
+
+### 🧩 Step 11: Final Preparation Before Exporting Morph OBJs
 
 Before exporting a morph:
 
-    -With the **mesh selected**, press `Ctrl + A` → choose **All Transforms**  
-   - This applies **Location**, **Rotation**, and **Scale** to the mesh.
-   - It ensures the exported OBJ matches the original coordinate space.
+- With the **mesh selected**, press `Ctrl + A` → choose **All Transforms**  
+  → This applies Location, Rotation, and Scale to the mesh.  
+  → It ensures the exported OBJ matches the original coordinate space.
 
 ---
 
-<p align="center">
-  <img src="https://i.postimg.cc/HkNpXpsm/Blender-5-5-2025-4-22-559-PM.png" alt="Export the OBJ" width="800">
-</p>
+### 📤 Step 12: Export the OBJ
 
-### Step 12: Export the OBJ
+With the morph still active (1.0), go to `File → Export → Wavefront (.obj)`.
 
-1. With the morph still active (`1.0`), go to **File → Export → Wavefront (.obj)**.
-2. In the export settings:
-   - **Apply Modifiers**: ON
-   - **Selection Only**: ON
-   - **Include Normals**: ON
-   - **Write UVs**: ON
-   - **Keep Vertex Order**: ON (VERY IMPORTANT)
+Use the following export settings:
 
-### ⚠️ Orientation Warning – Critical for Morphs
+| Setting             | Value        |
+|---------------------|--------------|
+| ✅ Apply Modifiers     | ON           |
+| ✅ Selection Only      | ON           |
+| ✅ Include Normals     | ON           |
+| ✅ Write UVs           | ON           |
+| ⚠️ Keep Vertex Order   | **ON** (CRUCIAL) |
+| ✅ Forward Axis        | **Y Forward** |
+| ✅ Up Axis             | **Z Up**     |
 
-> Diffeomorphic uses Blender’s default orientation (`-Y Forward, Z Up`) for general exports — but **OBJ morph targets must use `Y Forward, Z Up`** to match Daz Studio’s coordinate system and maintain vertex order.
+#### ⚠️ Orientation Warning – Critical for Morphs
 
-When exporting morph OBJs:
+Blender defaults to `-Y Forward, Z Up`, but Daz and Unreal morph targets require `Y Forward, Z Up` to preserve **vertex order** and **direction of deformation**.
 
-- ✅ **Forward**: `Y Forward`  
-- ✅ **Up**: `Z Up`  
-- ✅ **Keep Vertex Order**: ON (**CRUCIAL**)  
+If you export with the wrong orientation, the morph **will not apply correctly** — even if the mesh appears visually correct.
 
-This ensures the exported morphs can be properly imported as shape targets in Unreal Engine or Daz without distortion.
+📄 In the file name, paste the exact shape key name.  
+💾 Save the file to your `/OBJs` folder.
 
----
+💡 **Pro Tip:** Save an OBJ Export Preset in Blender with:
+- Apply Modifiers: ON  
+- Keep Vertex Order: ON  
+→ This ensures every morph export stays consistent and Unreal-ready.
 
-If you use the wrong orientation (`-Y Forward`), your morph will **not apply correctly**, even if the mesh appears identical.
-
-3. In the **file name**, paste the shape key name you copied earlier.
-
-4. Save the file to your `OBJs/` folder.
-
-> 💾 *Pro Tip:* Create and save an **OBJ Export Preset** in Blender with `Apply Modifiers` and `Keep Vertex Order` enabled — this ensures every morph export stays consistent and ready for Unreal.
-
-> Repeat this process for **each morph** you want to export. Only **one morph should be active at a time** during each export.
+🔁 Repeat for each morph. Only one morph should be active at export.
 
 ---
 
-🔄 Step 13: Snap Symmetry Before Export
-Before exporting your morph OBJ:
+### 🔄 Step 13: Snap Symmetry Before Export
 
-Enter Edit Mode on the base mesh
+Before exporting your base mesh or setting up the final morph file:
 
-Go to the Mesh menu → Snap → Symmetrize Topology
+- Enter **Edit Mode**  
+- Go to `Mesh → Snap → Symmetrize`
 
-This ensures perfect symmetry across the X-axis, critical for matching vertex indices during morph application
+This ensures perfect symmetry across the X-axis and aligns vertex indices cleanly for morphs.
 
-Important:
+---
 
-Once symmetry is snapped, do not save over this file
+### ⚠️🚨 CRITICAL WARNING – DO NOT OVERWRITE 🚨⚠️
 
-Save a new copy of this file — it is now symmetry-locked and no longer suitable for importing additional Daz morphs
+🛑 Once symmetry is snapped, **do not save over this file.**  
+This process locks the topology — importing further Daz morphs will no longer work correctly.
 
-📂 Step 14: Create Your Morph-Ready Base Mesh File
-Save the newly symmetrized version as a new .blend file
-Example: SF_MorphBase_Ready.blend
+💾 Immediately **save a new copy**, e.g.:  
+`SF_MorphBase_Ready.blend`
 
-This file will become your main character morph master — the base mesh used to gather, store, and export all morph targets.
+✅ This is now your **morph-application base mesh** for OBJ morphs, not Daz morphs.
 
-⬇️ Step 15: Import Your Morph OBJs
-Inside this new file:
+---
 
-Create a new Collection in your scene called Morphs
+### 📂 Step 14: Create Your Morph-Ready Base Mesh File
 
-Import each OBJ morph you've exported (one at a time) into this collection
-→ Use File → Import → Wavefront (.obj)
+- Save the newly symmetrized file as:  
+  `SF_MorphBase_Ready.blend`
 
-After each OBJ is imported:
+→ This file becomes your **morph collector** — the clean, base character mesh used to store and export all morphs for Unreal.
 
-Select the mesh
+---
 
-Use Blender's "Join as Shapes" (with the base selected last) to add it as a Shape Key
+### ⬇️ Step 15: Import Your Morph OBJs
 
-Name each shape key clearly (e.g., Bust_Lift_A, Arms_Upper_Definition, etc.)
+In your new morph-ready file:
 
-Once all morphs are added:
+1. Create a new **Collection** in the scene named `Morphs`
+2. Import each exported OBJ morph (one at a time):  
+   → `File → Import → Wavefront (.obj)`
+3. After each import:
+   - Select the imported mesh
+   - Shift-click your base mesh (select last)
+   - Use `Object → Join as Shapes` to convert it to a **Shape Key**
+   - Name each shape key clearly (e.g., `Bust_Lift_A`, `Arms_Upper_Definition`, etc.)
 
-Save this file
-Example: SF_MorphMaster_Unstripped.blend
+💾 Save the file after all morphs are added:  
+`SF_MorphMaster_Unstripped.blend`
 
-🧩 Step 16: Finalize for Unreal Export
-At this point, your file contains:
+---
 
-All morphs as shape keys
+### 🧩 Step 16: Finalize for Unreal Export
 
-Full rigging and weight painting
+At this point your file contains:
 
-Clean vertex order (60,336 after stripping)
+- ✅ All morphs as shape keys  
+- ✅ Full rigging and weight painting  
+- ✅ Clean vertex order  
+- ✅ Final vertex count: **60,336** (after stripping)  
 
-This is your master character file
+This becomes your **master character mesh** for Unreal export.
 
-Before export to Unreal Engine:
+#### Final steps before export:
 
-Enter Edit Mode
+1. Enter **Edit Mode**
+2. **Dissolve the following geometry** (use `L` to select, then `X` → Dissolve Vertices):
+   - `GP_Rectum`  
+   - `GP_Vagina`  
+   - `Sclera`  
+   - `Irises`  
+   - `Pupils`  
+   - `Teeth`  
+   - `Mouth`
+3. **Add new geometry** (final versions) for:
+   - Eyes  
+   - Mouth (teeth, tongue, etc.)
 
-Dissolve the following geometry:
+💾 Save this finalized export file as:  
+`SF_Character_Final.blend`
 
-GP_Rectum
+---
 
-GP_Vagina
+### ✅ Final Export-Ready Mesh
 
-Sclera
+You can now export this character as an FBX with:
+- ✅ All morph targets included  
+- ✅ Correct vertex count  
+- ✅ Clean symmetry  
+- ✅ Optimized eye & mouth geometry for game runtime
 
-Irises
-
-Pupils
-
-Teeth
-
-Mouth
-
-(Use L to select, then X → Dissolve Vertices)
-
-Add new geometry (custom meshes) for:
-
-Eyes
-
-Mouth (including teeth, etc.)
-→ These will be your final game-ready eye and mouth assets
-
-Save as:
-SF_Character_Final.blend
-
-✅ This is your final Unreal-ready mesh.
-You can now export this character via FBX with:
-
-All morph targets included
-
-Correct vertex count
-
-Clean symmetry
-
-Game-optimized eyes and mouth
-
-
-
+---
