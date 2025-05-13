@@ -209,7 +209,7 @@ This process locks the topology — importing further Daz morphs will no longer 
 
 ---
 
-### 🔄 Step 9: Snap Symmetry Before Export
+## 🔄 Step 9: Snap Symmetry Before Export
 
 Before exporting your morph OBJ:
 
@@ -220,7 +220,7 @@ This ensures perfect symmetry across the X-axis, which is critical for matching 
 
 ---
 
-### 🧩 Step 10: Final Preparation Before Exporting Morph OBJs
+## 🧩 Step 10: Final Preparation Before Exporting Morph OBJs
 
 Before exporting a morph:
 
@@ -230,18 +230,18 @@ Before exporting a morph:
 
 ---
 
-### 💾 Step 11: Immediately **save a new copy**, e.g.:  
+## 💾 Step 11: Immediately **save a new copy**, e.g.:  
 `SF_MorphBase_Ready.blend`
 This will serve as this current morph groups Master. Any new morphs will have to be applied to the Pre_Geo-Merged version.
 
 
-## 🧾 Exporting Morphs from the Morph Maker Base
+# 🧾 Exporting Morphs from the Morph Maker Base
 
 Once you’ve tested your shape keys and confirmed the geografts and character mesh have morphs working correctly and have symmetrized, you can begin exporting them one at a time as OBJ files for Unreal Engine morph target use.
 
 ---
 
-### Step 12: Activate One Morph at a Time
+## Step 12: Activate One Morph at a Time
 
 1. Go to the **Object Data Properties** tab (green triangle).
 2. Scroll to the **Shape Keys** list.
@@ -250,7 +250,7 @@ Once you’ve tested your shape keys and confirmed the geografts and character m
 
 ---
 
-### Step 13: Confirm Modifier Settings
+## Step 13: Confirm Modifier Settings
 
 Before exporting, make sure your **Subdivision Surface** modifier is configured and placed correctly:
 
@@ -263,18 +263,18 @@ Before exporting, make sure your **Subdivision Surface** modifier is configured 
 
 ---
 
-### 📤 Step 14: Export the OBJ
+## 📤 Step 14: Export the OBJ
 
 With the morph still active (1.0), go to **File → Export → Wavefront (.obj)**
 
-#### In the export settings:
+### In the export settings:
 - ✅ Apply Modifiers: ON  (**VERY IMPORTANT**)
 - ✅ Selection Only: ON  
 - ✅ Include Normals: ON  
 - ✅ Write UVs: ON  
 - ✅ Keep Vertex Order: ON (**VERY IMPORTANT**)
 
-#### ⚠️ Orientation Warning – Critical for Morphs
+## ⚠️ Orientation Warning – Critical for Morphs
 
 Diffeomorphic uses Blender’s default orientation (`-Y Forward, Z Up`) for general exports —  
 but OBJ morph targets must use **`Y Forward, Z Up`** to match Daz Studio’s coordinate system and maintain vertex order.
@@ -297,7 +297,7 @@ even if the mesh appears identical.
 
 ---
 
-### 📂 Step 14: Open Your Morph Finisher File
+## 📂 Step 14: Open Your Morph Finisher File
 
 Open the `MorphFinisher.blend` file that was saved earlier during your **Master Base Character Creation** process.
 
@@ -312,7 +312,7 @@ You will now begin adding morph shape keys to this file.
 
 ---
 
-### ⬇️ Step 15: Import Your Morph OBJs
+## ⬇️ Step 15: Import Your Morph OBJs
 
 Inside this new file:
 
@@ -332,7 +332,7 @@ After each OBJ is imported:
 
 ---
 
-### 🧩 Step 16: Finalize for Unreal Export
+## 🧩 Step 16: Finalize for Unreal Export
 
 At this point, your file contains:
 
