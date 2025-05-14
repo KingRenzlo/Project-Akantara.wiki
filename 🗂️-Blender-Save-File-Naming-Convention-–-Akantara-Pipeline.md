@@ -51,6 +51,7 @@ Use a consistent label for each character:
 | S1     | Subdivision Level 1 (used for morph targets)                           |
 | S2     | Subdivision Level 2 (final game mesh / LOD0)                           |
 | X      | Snap to symmetry applied (pre-mirror fix for weight paint)             |
+| Q      | Triangulated geometry applied (Final export topology)                  |
 | T      | Successfully tested in Unreal Engine                                   |
 | M      | Morphs added and working (can include blendshapes, facial, etc.)       |
 | D      | Dissolved or removed unnecessary geometry (e.g., eyes, mouthbags, etc.)|
