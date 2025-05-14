@@ -48,6 +48,7 @@ Use a consistent label for each character:
 | J      | Jiggle bones added and correctly named                                 |
 | C      | Control bones added and parented correctly                             |
 | W      | Weight painting finalized                                              |
+| B      | Mouth-Bag added from Metahuman donor                                   |
 | S1     | Subdivision Level 1 (used for morph targets)                           |
 | S2     | Subdivision Level 2 (final game mesh / LOD0)                           |
 | X      | Snap to symmetry applied (pre-mirror fix for weight paint)             |
