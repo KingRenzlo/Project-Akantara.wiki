@@ -44,12 +44,12 @@ Use a consistent label for each character:
 |--------|-------------------------------------------------------------------------|
 | E      | Eyes added and rigged                                                  |
 | G      | Geografts merged (e.g., anatomy shells)                                |
+| U#     | UVs merged. & tile count (e.g., `U2`, `U8`)                            |
 | J      | Jiggle bones added and correctly named                                 |
 | C      | Control bones added and parented correctly                             |
 | W      | Weight painting finalized                                              |
 | S1     | Subdivision Level 1 (used for morph targets)                           |
 | S2     | Subdivision Level 2 (final game mesh / LOD0)                           |
-| U#     | UV tile count (e.g., `U1`, `U8` for UDIMs or merged tiles)             |
 | X      | Snap to symmetry applied (pre-mirror fix for weight paint)             |
 | T      | Successfully tested in Unreal Engine                                   |
 | M      | Morphs added and working (can include blendshapes, facial, etc.)       |
